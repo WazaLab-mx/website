@@ -20,29 +20,21 @@ const servicesKeys = ["0", "1", "2"] as const;
 const projects = [
   {
     title: "San Luis Way",
-    video: "/video/sanluisway-promo.mp4",
-    poster: "/video/sanluisway-promo.jpg",
     tagKey: "0",
     stack: ["Next.js", "Supabase", "Gemini", "Tailwind"],
   },
   {
     title: "Ruido Regional",
-    video: "/video/ruido-regional-promo.mp4",
-    poster: "/video/ruido-regional-promo.jpg",
     tagKey: "1",
     stack: ["Vite", "Three.js", "JavaScript", "CSS"],
   },
   {
     title: "Roster OS",
-    video: "/video/rosteros-promo-es.mp4",
-    poster: "/video/rosteros-promo-es.jpg",
     tagKey: "2",
     stack: ["React", "Node.js", "Railway", "Tailwind"],
   },
   {
     title: "Moon Control",
-    video: "/video/mooncontrol-promo.mp4",
-    poster: "/video/mooncontrol-promo.jpg",
     tagKey: "3",
     stack: ["Next.js", "FastAPI", "Supabase", "Meta API"],
   },
@@ -51,6 +43,8 @@ const projects = [
 export default function Home() {
   const t = useTranslations("home");
   const tA11y = useTranslations("common.accessibility");
+  const tHero = useTranslations("projects.hero");
+  const media = (key: string) => ({ video: tHero(`${key}.video`), poster: tHero(`${key}.poster`) });
   const [openProject, setOpenProject] = useState<number | null>(null);
 
   const scrollToPillars = () => {
@@ -220,8 +214,8 @@ export default function Home() {
                 >
                   <div className="relative aspect-video overflow-hidden rounded-lg bg-gray-200 dark:bg-gray-800">
                     <HoverVideo
-                      src={p.video}
-                      poster={p.poster}
+                      src={media(p.tagKey).video}
+                      poster={media(p.tagKey).poster}
                       title={p.title}
                       className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
                     />
@@ -261,8 +255,8 @@ export default function Home() {
 
         {openProject !== null && (
           <VideoLightbox
-            src={projects[openProject].video}
-            poster={projects[openProject].poster}
+            src={media(projects[openProject].tagKey).video}
+            poster={media(projects[openProject].tagKey).poster}
             title={projects[openProject].title}
             onClose={() => setOpenProject(null)}
           />

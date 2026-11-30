@@ -25,8 +25,8 @@
           "Community"
         ],
         "link": "https://sanluisway.com",
-        "video": "/video/sanluisway-promo.mp4",
-        "poster": "/video/sanluisway-promo.jpg"
+        "video": "/video/sanluisway-promo-en.mp4",
+        "poster": "/video/sanluisway-promo-en.jpg"
       },
       "1": {
         "title": "Ruido Regional",
@@ -61,8 +61,8 @@
           "Datengetriebenes Marketing"
         ],
         "link": "/contact",
-        "video": "/video/mooncontrol-promo.mp4",
-        "poster": "/video/mooncontrol-promo.jpg"
+        "video": "/video/mooncontrol-promo-en.mp4",
+        "poster": "/video/mooncontrol-promo-en.jpg"
       }
     }
   }
