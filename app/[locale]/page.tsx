@@ -20,7 +20,6 @@ const projects = [
     title: "San Luis Way",
     video: "/video/sanluisway-promo.mp4",
     poster: "/video/sanluisway-promo.jpg",
-    link: "https://sanluisway.com",
     tagKey: "0",
     stack: ["Next.js", "Supabase", "Gemini", "Tailwind"],
   },
@@ -28,7 +27,6 @@ const projects = [
     title: "Ruido Regional",
     video: "/video/ruido-regional-promo.mp4",
     poster: "/video/ruido-regional-promo.jpg",
-    link: "https://ruidoregional.com",
     tagKey: "1",
     stack: ["Vite", "Three.js", "JavaScript", "CSS"],
   },
@@ -36,7 +34,6 @@ const projects = [
     title: "Roster OS",
     video: "/video/rosteros-promo-es.mp4",
     poster: "/video/rosteros-promo-es.jpg",
-    link: "https://roster-os.com",
     tagKey: "2",
     stack: ["React", "Node.js", "Railway", "Tailwind"],
   },
@@ -44,7 +41,6 @@ const projects = [
     title: "Moon Control",
     video: "/video/mooncontrol-promo.mp4",
     poster: "/video/mooncontrol-promo.jpg",
-    link: "/contact",
     tagKey: "3",
     stack: ["Next.js", "FastAPI", "Supabase", "Meta API"],
   },
@@ -214,9 +210,7 @@ export default function Home() {
               {projects.map((p, i) => (
                 <Link
                   key={p.title}
-                  href={p.link}
-                  target="_blank"
-                  rel="noopener noreferrer"
+                  href={`/projects#p${i}`}
                   className={`smooth-reveal stagger-${i + 1} group block`}
                 >
                   <div className="relative aspect-video overflow-hidden rounded-lg bg-gray-200 dark:bg-gray-800">

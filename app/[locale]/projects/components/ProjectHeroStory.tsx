@@ -34,6 +34,14 @@ export function ProjectHeroStory({ projects }: ProjectHeroStoryProps) {
     setProgress(0);
   }, [activeIndex]);
 
+  // Deep link: /projects#p2 opens the third project
+  useEffect(() => {
+    const match = window.location.hash.match(/^#p(\d+)$/);
+    if (!match) return;
+    const index = Number(match[1]);
+    if (index >= 0 && index < projects.length) setActiveIndex(index);
+  }, [projects.length]);
+
   // Keyboard navigation
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
