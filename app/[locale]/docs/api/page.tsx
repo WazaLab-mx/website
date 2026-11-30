@@ -54,22 +54,6 @@ export default function APIDocsPage() {
         </li>
       </ul>
 
-      <h3>{t("endpoints.web3.title")}</h3>
-      <ul>
-        <li>
-          <code>POST /api/v1/web3/deploy</code>
-          <p>{t("endpoints.web3.deploy")}</p>
-        </li>
-        <li>
-          <code>GET /api/v1/web3/contracts/{"{address}"}</code>
-          <p>{t("endpoints.web3.getContract")}</p>
-        </li>
-        <li>
-          <code>POST /api/v1/web3/interact</code>
-          <p>{t("endpoints.web3.interact")}</p>
-        </li>
-      </ul>
-
       <h2>{t("rateLimits.title")}</h2>
       <p>{t("rateLimits.description")}</p>
       <ul>

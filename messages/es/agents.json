@@ -20,36 +20,44 @@
     },
     "about": {
       "title": "Sobre WAZA",
-      "description": "WAZA crea herramientas prácticas de IA y desarrollo a medida para empresas. Productos nativos de IA, desarrollo personalizado, consultoría y capacitación. Con base en México (CDMX y SLP).",
+      "description": "WAZA es un laboratorio de desarrollo con IA en México. Construye y opera plataformas, agentes, reportes y contenido programático para negocios, medios y agencias, en sociedad con Moon Guides (estudio creativo). Base: San Luis Potosí y CDMX.",
       "email": "Correo",
       "location": "Ubicación",
-      "locationValue": "Ciudad de México y San Luis Potosí, México"
+      "locationValue": "San Luis Potosí y Ciudad de México, México"
     },
     "projects": {
-      "title": "Proyectos Destacados",
-      "viewAll": "Ver los 22 proyectos",
+      "title": "Proyectos destacados",
+      "viewAll": "Ver todos los proyectos",
       "items": {
-        "0": { "desc": "Agente de IA con más de 20 integraciones de herramientas" },
-        "1": { "desc": "Gestión inteligente de presupuestos (10,000+ usuarios)" },
-        "2": { "desc": "Herramienta de generación de subagentes para Claude Code" },
-        "3": { "desc": "Generador de briefs publicitarios con IA" },
-        "4": { "desc": "Investigación de anuncios con IA para Facebook y TikTok" }
+        "0": {
+          "desc": "Guía curada de San Luis Potosí con datos abiertos para agentes (MCP, CLI)"
+        },
+        "1": {
+          "desc": "Plataforma de marketing para grupos de restaurantes: ventas, pauta, contenido y reseñas"
+        },
+        "2": {
+          "desc": "Roster, contratos, regalías y liquidaciones para managers y sellos"
+        },
+        "3": {
+          "desc": "Medio independiente de música regional mexicana con rutas de conciertos por IA"
+        },
+        "4": {
+          "desc": "Generador de briefs publicitarios con IA"
+        }
       }
     },
     "services": {
       "title": "Servicios",
       "viewAll": "Ver todos los servicios",
       "items": [
-        "Soluciones Empresariales Inteligentes",
-        "Asistentes Personales de IA",
-        "Creación de Contenido Inteligente",
-        "Mejora de Experiencia del Cliente",
-        "Herramientas de Crecimiento Empresarial",
-        "Análisis Empresarial Inteligente",
-        "Automatización Inteligente del Trabajo",
-        "Desarrollo de Agentes IA",
-        "Desarrollo Web3",
-        "Integración IA-Web3"
+        "Plataformas a medida",
+        "Datos y reportes que deciden",
+        "Agentes y automatización",
+        "Contenido programático",
+        "Operación sin recaptura",
+        "Experiencias que se recuerdan",
+        "Capacitación: IA para equipos",
+        "Capacitación: IA para creativos"
       ]
     },
     "pricing": {
@@ -57,11 +65,26 @@
       "viewAll": "Ver detalles de precios",
       "popularBadge": "Popular",
       "items": {
-        "0": { "name": "MVP Fast-Lane", "duration": "6-10 semanas" },
-        "1": { "name": "Retainer de Crecimiento", "duration": "Continuo" },
-        "2": { "name": "Sprint de Descubrimiento", "duration": "1 semana" },
-        "3": { "name": "Features a la Carta", "duration": "Modular" },
-        "4": { "name": "Soporte Premium", "duration": "24/7" }
+        "0": {
+          "name": "MVP Fast-Lane",
+          "duration": "6-10 semanas"
+        },
+        "1": {
+          "name": "Retainer de Crecimiento",
+          "duration": "Continuo"
+        },
+        "2": {
+          "name": "Sprint de Descubrimiento",
+          "duration": "1 semana"
+        },
+        "3": {
+          "name": "Features a la Carta",
+          "duration": "Modular"
+        },
+        "4": {
+          "name": "Soporte Premium",
+          "duration": "24/7"
+        }
       }
     },
     "openclaw": {
@@ -73,7 +96,12 @@
       "copied": "¡Copiado!",
       "viewSkill": "Ver SKILL.md",
       "whatIncludes": "Lo que obtiene tu agente:",
-      "includes": ["10 servicios y planes de precios", "22 referencias de proyectos", "Datos de contacto y FAQ", "Enlaces a llms.txt y llms-full.txt"]
+      "includes": [
+        "6 servicios y 5 planes",
+        "Proyectos en producción con enlaces",
+        "Datos de contacto y FAQ",
+        "Enlaces a llms.txt y llms-full.txt"
+      ]
     },
     "cta": {
       "title": "Integración y API",

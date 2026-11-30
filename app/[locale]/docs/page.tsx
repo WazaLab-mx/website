@@ -65,21 +65,6 @@ export default function DocumentationPage() {
                   </Button>
                 </div>
               </div>
-
-              {/* Web3 Development */}
-              <div className="rounded-lg border bg-card text-card-foreground shadow-sm">
-                <div className="p-6">
-                  <h3 className="text-2xl font-bold">{t("sections.web3.title")}</h3>
-                  <p className="text-sm text-muted-foreground mt-2">
-                    {t("sections.web3.description")}
-                  </p>
-                  <Button asChild className="mt-4 w-full bg-gradient-to-r from-[#7C2D3E] to-[#7C2D3E]/90">
-                    <Link href="/docs/web3">
-                      {t("sections.web3.button")} <ArrowRight className="ml-2 h-4 w-4" />
-                    </Link>
-                  </Button>
-                </div>
-              </div>
             </div>
           </div>
         </section>

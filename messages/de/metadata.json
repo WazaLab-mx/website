@@ -2,104 +2,74 @@
   "metadata": {
     "pages": {
       "home": {
-        "title": "WAZA - Technologie, die durch Nutzung staerker wird",
-        "description": "WAZA entwickelt KI-native Systeme, die sich kontinuierlich weiterentwickeln, anpassen und verbessern und statische Produkte in lebendige Oekosysteme verwandeln.",
-        "keywords": "KI-Agentur, Geschaeftsautomatisierung, KI-Agenten, Web3-Loesungen, adaptive Technologie"
+        "title": "WAZA - Angewandte KI, echte Produkte, in Produktion",
+        "description": "KI-Entwicklungslabor in Mexiko. Plattformen, Agenten, Daten und programmatischer Content fuer Unternehmen, Medien und Agenturen, in Partnerschaft mit Moon Guides.",
+        "keywords": "KI-Entwicklung, massgeschneiderte Plattformen, WhatsApp-Agenten, Marketing-Reports, programmatisches Video, Moon Guides, Mexiko"
       },
       "about": {
-        "title": "Ueber uns",
-        "description": "Erfahren Sie mehr ueber WAZAs Mission, Vision und Ansatz zur Entwicklung KI-nativer Technologie, die sich kontinuierlich weiterentwickelt.",
-        "keywords": "ueber WAZA, KI-Team, Mission, Vision, adaptive Technologie"
+        "title": "Ueber WAZA",
+        "description": "Wer wir sind, wie wir arbeiten und warum wir in Produktion liefern. KI-Entwicklungslabor in Mexiko, Partner von Moon Guides.",
+        "keywords": "ueber WAZA, KI-Labor Mexiko, Moon Guides, wie wir arbeiten"
       },
       "agents": {
-        "title": "KI-Agenten",
-        "description": "Entdecken Sie WAZAs KI-Agenten: intelligente Assistenten, die Aufgaben automatisieren, Daten analysieren und Ihr Unternehmen staerken.",
-        "keywords": "KI-Agenten, intelligente Assistenten, Automatisierung, Business-Bots"
-      },
-      "calculator": {
-        "title": "KI-ROI-Rechner",
-        "description": "Erfahren Sie, wie viel Zeit und Geld Ihr Unternehmen mit KI-Automatisierung sparen koennte. Kostenloses Quiz mit personalisierten Ergebnissen.",
-        "keywords": "KI-ROI-Rechner, Automatisierungseinsparungen, KI-Bewertung, Business-KI-Rechner"
+        "title": "Fuer KI-Agenten",
+        "description": "Strukturierte Informationen ueber WAZA fuer KI-Agenten und LLMs: Projekte, Leistungen und Kontakt.",
+        "keywords": "KI-Agenten, llms.txt, WAZA, MCP"
       },
       "chat": {
         "title": "KI-Chat",
-        "description": "Sprechen Sie mit unserem KI-Assistenten, um WAZAs Dienstleistungen kennenzulernen und die perfekte Loesung fuer Ihr Unternehmen zu finden.",
-        "keywords": "KI-Chat, virtueller Assistent, Service-Anfrage, WAZA-Chat"
+        "description": "Sprechen Sie mit unserem Assistenten ueber die Leistungen und Projekte von WAZA.",
+        "keywords": "KI-Chat, Assistent, WAZA"
       },
       "contact": {
         "title": "Kontakt",
-        "description": "Kontaktieren Sie WAZA, um zu besprechen, wie KI und Web3 Ihr Unternehmen transformieren koennen. Vereinbaren Sie eine kostenlose Beratung.",
-        "keywords": "Kontakt WAZA, KI-Beratung, Demo vereinbaren, Tech-Agentur Kontakt"
+        "description": "Erzaehlen Sie uns das Problem. Wir schlagen die Loesung vor, bauen sie und bringen sie zum Laufen.",
+        "keywords": "Kontakt WAZA, KI-Entwicklung Mexiko, Plattform anfragen"
       },
       "projects": {
         "title": "Projekte",
-        "description": "Entdecken Sie WAZAs Projektportfolio: KI-Loesungen, Automatisierung und Web3, die Unternehmen transformieren.",
-        "keywords": "KI-Projekte, WAZA-Portfolio, Erfolgsgeschichten, Tech-Loesungen"
+        "description": "WAZA-Projekte in Produktion: San Luis Way, Ruido Regional, Roster OS und Moon Control.",
+        "keywords": "WAZA Projekte, San Luis Way, Ruido Regional, Roster OS, Moon Control"
       },
       "services": {
-        "title": "Dienstleistungen",
-        "description": "Komplettes KI-Dienstleistungspaket: intelligente Agenten, Automatisierung, praediktive Analytik, Web3 und mehr. Massgeschneiderte Loesungen.",
-        "keywords": "KI-Dienstleistungen, Geschaeftsautomatisierung, KI-Agenten, Web3-Entwicklung, Tech-Beratung"
+        "title": "Leistungen",
+        "description": "Massgeschneiderte Plattformen, Daten und Reports, Agenten und Automatisierung, programmatischer Content, Betrieb ohne Doppelerfassung und digitale Erlebnisse.",
+        "keywords": "KI-Leistungen, Plattformen, WhatsApp-Agenten, Marketing-Reports, programmatisches Video"
       },
       "services_aiAgents": {
-        "title": "KI-Agenten-Entwicklung",
-        "description": "Wir entwickeln massgeschneiderte KI-Agenten, die Prozesse automatisieren, intelligente Entscheidungen treffen und mit Ihrem Unternehmen skalieren.",
-        "keywords": "KI-Agenten-Entwicklung, intelligente Bots, Prozessautomatisierung, individuelle KI"
+        "title": "Agenten und Automatisierung",
+        "description": "WhatsApp- und Instagram-Bots, die antworten, Leads qualifizieren und das Team benachrichtigen. Agenten mit Zugriff auf Ihre Daten.",
+        "keywords": "KI-Agenten, WhatsApp-Bot, Lead-Qualifizierung, Automatisierung"
       },
       "services_aiFundamentals": {
-        "title": "KI-Grundlagen-Schulung",
-        "description": "KI-Kurse und Workshops fuer Unternehmensteams. Lernen Sie, kuenstliche Intelligenz in Ihrer Organisation zu implementieren und zu nutzen.",
-        "keywords": "KI-Schulung, Kurse kuenstliche Intelligenz, KI-Workshops, Unternehmens-KI-Ausbildung"
-      },
-      "services_aiWeb3Integration": {
-        "title": "KI- und Web3-Integration",
-        "description": "Wir kombinieren kuenstliche Intelligenz mit Web3-Technologien, um dezentrale und intelligente Loesungen zu schaffen.",
-        "keywords": "KI-Web3-Integration, Blockchain-KI, dezentrale Loesungen, KI-Smart-Contracts"
-      },
-      "services_aiWeb3Training": {
-        "title": "KI- und Web3-Schulung",
-        "description": "Spezialisierte Schulung an der Schnittstelle von KI und Web3. Bereiten Sie Ihr Team auf die naechste Technologie-Generation vor.",
-        "keywords": "KI-Web3-Schulung, Blockchain-Kurse, Schulung aufkommende Technologien"
-      },
-      "services_businessGrowth": {
-        "title": "Business-Wachstumstools",
-        "description": "KI-gesteuerte Tools fuer beschleunigtes Geschaeftswachstum: Lead-Generierung, Marktanalyse und Optimierung.",
-        "keywords": "Geschaeftswachstum KI, Business-Tools, Lead-Generierung, Vertriebsoptimierung"
+        "title": "KI fuer Business-Teams",
+        "description": "Praxis-Workshop ueber 4 Wochen, um KI in Vertrieb, Betrieb und Marketing mit eigenen Daten zu nutzen.",
+        "keywords": "KI-Schulung, KI-Workshop Unternehmen"
       },
       "services_customerExperience": {
-        "title": "KI-Kundenerlebnis",
-        "description": "Transformieren Sie Ihr Kundenerlebnis mit KI: intelligente Chatbots, Personalisierung und automatisierter 24/7-Support.",
-        "keywords": "KI-Kundenerlebnis, Chatbots, Personalisierung, automatisierter Support, intelligente CX"
-      },
-      "services_personalAI": {
-        "title": "Persoenliche KI-Assistenten",
-        "description": "Individuelle KI-Assistenten, die sich an Ihre Beduerfnisse anpassen, Aufgaben verwalten und Ihre Produktivitaet steigern.",
-        "keywords": "persoenlicher KI-Assistent, KI-Produktivitaet, intelligentes Aufgabenmanagement, virtueller Assistent"
+        "title": "Erlebnisse, die in Erinnerung bleiben",
+        "description": "3D-Websites, Spiele mit Preisen und digitale Medien mit eigener Redaktion. Kreativdirektion mit Moon Guides.",
+        "keywords": "digitale Erlebnisse, 3D im Browser, digitale Medien"
       },
       "services_smartInsights": {
-        "title": "Intelligente Business-Analysen",
-        "description": "Gewinnen Sie umsetzbare Erkenntnisse mit KI: praediktive Analytik, Datenvisualisierung und automatisierte Berichte.",
-        "keywords": "intelligente Analytik, KI-Business-Intelligence, praediktive Analytik, automatisierte Berichte"
+        "title": "Daten und Reports, die entscheiden",
+        "description": "Reports, die Verkaeufe, Anzeigen, Content und Bewertungen verknuepfen und in einer Empfehlung enden. Moon Control.",
+        "keywords": "Marketing-Reports, Restaurant-Analytik, Moon Control"
       },
       "services_smartBusiness": {
-        "title": "Intelligente Business-Loesungen",
-        "description": "Umfassende KI-Loesungen fuer Unternehmen: Prozessoptimierung, Entscheidungsfindung und digitale Transformation.",
-        "keywords": "KI-Business-Loesungen, digitale Transformation, Prozessoptimierung, Unternehmens-KI"
+        "title": "Massgeschneiderte Plattformen",
+        "description": "Portale, Verzeichnisse und interne Tools auf Ihren Daten, mehrsprachig und offen fuer KI-Agenten.",
+        "keywords": "Plattform nach Mass, Verzeichnis, Kundenportal, Next.js Supabase"
       },
       "services_smartContent": {
-        "title": "Intelligente Content-Erstellung",
-        "description": "Generieren Sie hochwertige Inhalte mit KI: Texte, Bilder, Videos und automatisierte Content-Strategien.",
-        "keywords": "KI-Content-Erstellung, Content-Generierung, KI-Marketing, automatisierte Inhalte"
+        "title": "Programmatischer Content",
+        "description": "Videos, Reports und Assets aus Code und Daten. Promos, Erklaervideos und Avatare in Tagen.",
+        "keywords": "programmatisches Video, KI-Content, Avatare, HyperFrames"
       },
       "services_smartAutomation": {
-        "title": "Intelligente Arbeitsautomatisierung",
-        "description": "Automatisieren Sie Workflows mit KI: eliminieren Sie repetitive Aufgaben, reduzieren Sie Fehler und steigern Sie die Effizienz.",
-        "keywords": "KI-Arbeitsautomatisierung, intelligente Workflows, operative Effizienz, intelligente RPA"
-      },
-      "services_web3": {
-        "title": "Web3-Entwicklung",
-        "description": "Web3-Anwendungsentwicklung: Smart Contracts, DApps, Tokenisierung und massgeschneiderte Blockchain-Loesungen.",
-        "keywords": "Web3-Entwicklung, Smart Contracts, DApps, Blockchain, Tokenisierung"
+        "title": "Betrieb ohne Doppelerfassung",
+        "description": "Bestellungen per Kamera, Routen von der Karte, Dokumente nach Excel. Weniger manuelle Erfassung.",
+        "keywords": "Betriebsautomatisierung, Bestell-OCR, Vertriebsrouten, Kontoauszuege nach Excel"
       },
       "docs": {
         "title": "Dokumentation",

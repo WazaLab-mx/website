@@ -1,195 +1,134 @@
 {
   "services": {
     "banner": {
-      "text": "Wir haben unser Betriebsmodell aktualisiert, um Ergebnisse besser mit der Lieferung abzustimmen. Erfahren Sie, wie wir arbeiten unter",
-      "link": "Über uns → Betriebsmodell"
+      "text": "Wir arbeiten in jedem Projekt mit dem Kreativstudio Moon Guides. Mehr dazu unter",
+      "link": "Über uns → Wie wir arbeiten"
     },
     "hero": {
-      "badge": "KI-Native Technologie",
-      "title": "Unsere Dienstleistungen",
-      "description": "Entdecken Sie, wie WAZAs KI-native Technologie Ihr Unternehmen mit unserem umfassenden Dienstleistungsangebot transformieren kann.",
-      "cta": "Loslegen"
+      "badge": "Leistungen",
+      "title": "Was wir bauen",
+      "description": "Plattformen, Daten, Agenten und Content für Unternehmen, Medien und Agenturen. Vom Briefing bis zur Produktion, mit Moon Guides als Kreativpartner.",
+      "cta": "Sprechen wir"
     },
     "grid": {
-      "title": "Wie Wir Ihrem Unternehmen Helfen Können",
-      "description": "Intelligente Lösungen, die lernen und sich mit der Zeit verbessern, und Ihr Unternehmen jeden Tag effizienter und erfolgreicher machen.",
-      "learnMore": "Mehr Erfahren",
-      "whatYouGet": "Was Sie Bekommen:",
+      "title": "Sechs Dinge, die wir gut können",
+      "description": "Jede Leistung stammt aus einem Produkt, das bereits mit echten Kunden läuft. Fragen Sie nach dem Fall.",
+      "learnMore": "Details ansehen",
+      "whatYouGet": "Enthalten:",
       "items": {
         "0": {
-          "title": "Intelligente Geschäftslösungen",
-          "description": "Wir erstellen intelligente Systeme, die Ihr Unternehmen verstehen und es besser funktionieren lassen. Wie ein super-intelligenter Assistent, der Ihre Vorlieben lernt und jeden Tag besser wird.",
+          "title": "Maßgeschneiderte Plattformen",
+          "description": "Portale, Verzeichnisse und interne Tools auf Ihren Live-Daten. Vom Datenbankschema bis zum Deployment, von Anfang an mehrsprachig und responsiv.",
           "features": {
-            "0": "Systeme, die Ihre Geschäftsanforderungen lernen",
-            "1": "Automatische Verbesserungen im Laufe der Zeit",
-            "2": "Einfach zu bedienende intelligente Funktionen",
-            "3": "Zeitsparende Automatisierung"
+            "0": "Design, Daten, Oberfläche und Deployment",
+            "1": "Mehrsprachig und responsiv ab Tag eins",
+            "2": "Integrationen: Kasse, Meta, WhatsApp, Google",
+            "3": "Datenschicht für KI-Agenten (MCP, CLI)"
           }
         },
         "1": {
-          "title": "Persönliche KI-Assistenten",
-          "description": "Stellen Sie sich einen intelligenten Assistenten vor, der genau weiß, wie Sie Dinge erledigt haben möchten. Unsere KI-Assistenten lernen Ihre Vorlieben und machen Ihre Arbeit einfacher und effizienter.",
+          "title": "Daten und Reports, die entscheiden",
+          "description": "Wöchentliche und monatliche Reports, die Verkäufe, Anzeigen, Content und Bewertungen verknüpfen und in einer konkreten Empfehlung enden.",
           "features": {
-            "0": "Personalisierte Hilfe für Ihre Bedürfnisse",
-            "1": "Intelligentes Aufgabenmanagement",
-            "2": "Hilfreiche Vorschläge und Erinnerungen",
-            "3": "Einfache Kommunikation und Unterstützung"
+            "0": "Kassenumsätze × Content und Anzeigen",
+            "1": "Was skalieren, korrigieren oder abschalten",
+            "2": "Bewertungen pro Standort, von KI erklärt",
+            "3": "Portale pro Marke und pro Kunde"
           }
         },
         "2": {
-          "title": "Intelligente Content-Erstellung",
-          "description": "Lassen Sie KI Ihnen helfen, großartige Inhalte für Ihr Unternehmen zu erstellen. Von Social-Media-Posts bis hin zu Marketingmaterialien lernen unsere Tools Ihren Stil und helfen Ihnen, Inhalte zu erstellen, die Ihr Publikum ansprechen.",
+          "title": "Agenten und Automatisierung",
+          "description": "WhatsApp- und Instagram-Bots, die antworten, Leads qualifizieren und das Team benachrichtigen. Agenten, die mit Ihren Systemen verbunden sind, keine generischen Chatbots.",
           "features": {
-            "0": "Inhalte, die zu Ihrer Marke passen",
-            "1": "Auf Ihr Publikum zugeschnittene Ideen",
-            "2": "Zeitsparende Content-Tools",
-            "3": "Einfach zu bedienende Erstellungstools"
+            "0": "Ein Posteingang für WhatsApp + Instagram",
+            "1": "Lead-Qualifizierung mit KI",
+            "2": "Automatische Benachrichtigungen und Nachverfolgung",
+            "3": "Agenten mit Zugriff auf Ihre Daten"
           }
         },
         "3": {
-          "title": "Kundenerlebnis-Verbesserung",
-          "description": "Machen Sie Ihre Kunden glücklicher mit personalisierten Erlebnissen. Unsere Tools lernen, was Ihre Kunden mögen, und helfen Ihnen, besseren Service zu bieten, der sie immer wieder zurückkommen lässt.",
+          "title": "Programmatischer Content",
+          "description": "Videos, Reports und Assets aus Code und Daten. Promos, Erklärvideos und Avatare in Tagen, mit Versionen pro Sprache und Format.",
           "features": {
-            "0": "Personalisierter Kundenservice",
-            "1": "Intelligente Kundeneinblicke",
-            "2": "Bessere Kundenzufriedenheit",
-            "3": "Einfach zu bedienende Kundentools"
+            "0": "Aus Code gerenderte Videos",
+            "1": "KI-generierte Stimme und Musik",
+            "2": "Versionen pro Sprache und Format",
+            "3": "Avatare und automatisierte Social Media"
           }
         },
         "4": {
-          "title": "Unternehmenswachstums-Tools",
-          "description": "Tools, die Ihrem Unternehmen helfen, intelligenter und stärker zu wachsen. Unsere Systeme lernen aus Ihren Geschäftsabläufen und helfen Ihnen, bessere Entscheidungen für anhaltenden Erfolg zu treffen.",
+          "title": "Betrieb ohne Doppelerfassung",
+          "description": "Bestellungen per Handykamera erfasst, Vertriebsrouten von der Karte geplant, Kontoauszüge in Excel. Weniger manuelle Erfassung, weniger Fehler.",
           "features": {
-            "0": "Intelligente Geschäftseinblicke",
-            "1": "Wachstumsempfehlungen",
-            "2": "Leistungsüberwachung",
-            "3": "Leicht verständliche Berichte"
+            "0": "OCR für Dokumente, Belege und Bestellungen",
+            "1": "Optimierte Routen und Besuche",
+            "2": "Anbindung an ERP und Tabellen",
+            "3": "WhatsApp-Benachrichtigungen und Bestätigungen"
           }
         },
         "5": {
-          "title": "Intelligente Geschäftseinblicke",
-          "description": "Erhalten Sie hilfreiche Einblicke in die Zukunft Ihres Unternehmens. Unsere Tools analysieren Ihre Geschäftsdaten und helfen Ihnen, kluge Entscheidungen zu treffen, indem sie zeigen, was als nächstes passieren könnte.",
+          "title": "Erlebnisse, die in Erinnerung bleiben",
+          "description": "Websites, durch die man geht, Büros als Videospiel, Spiele mit echten Preisen und Medien mit eigener Redaktion. Für Marken, die auffallen müssen.",
           "features": {
-            "0": "Vorhersagen zukünftiger Trends",
-            "1": "Geschäftsaktualisierungen in Echtzeit",
-            "2": "Intelligente Empfehlungen",
-            "3": "Leicht lesbare Berichte"
-          }
-        },
-        "6": {
-          "title": "Intelligente Arbeitsautomatisierung",
-          "description": "Lassen Sie KI Ihre Routineaufgaben erledigen, während Sie sich auf das Wachstum Ihres Unternehmens konzentrieren. Unsere Automatisierungstools lernen Ihre Prozesse und machen Ihre Arbeit einfacher und effizienter.",
-          "features": {
-            "0": "Zeitsparende Automatisierung",
-            "1": "Intelligentes Aufgabenmanagement",
-            "2": "Einfache Prozessabwicklung",
-            "3": "Hilfreiche Fortschrittsmeldungen"
-          }
-        },
-        "7": {
-          "title": "KI-Agenten-Entwicklung",
-          "description": "Maßgeschneiderte KI-Agenten für Ihre spezifischen Geschäftsanforderungen. Wir entwickeln intelligente Agenten, die lernen, sich anpassen und Ihre Abläufe durch kontinuierliche Interaktion und Verbesserung optimieren.",
-          "features": {
-            "0": "Individuell entwickelte KI-Agenten",
-            "1": "Adaptive Lernsysteme",
-            "2": "Integration mit bestehenden Tools",
-            "3": "Kontinuierliche Optimierung"
-          }
-        },
-        "8": {
-          "title": "Web3-Entwicklungsschulung",
-          "description": "Experten-Blockchain-Entwicklung, Smart-Contract-Programmierung und umfassende Sicherheitsauditierung. Aufbau sicherer und skalierbarer dezentraler Lösungen.",
-          "features": {
-            "0": "Maßgeschneiderte Blockchain-Lösungen",
-            "1": "Smart-Contract-Entwicklung",
-            "2": "Sicherheitsauditierung",
-            "3": "DApp-Architektur und -Design"
-          }
-        },
-        "9": {
-          "title": "KI-Web3-Integrationsschulung",
-          "description": "Kombinieren Sie die Kraft der KI mit Blockchain-Technologie. Wir entwickeln intelligente dezentrale Systeme, die maschinelles Lernen und Smart Contracts für innovative Lösungen nutzen.",
-          "features": {
-            "0": "KI-gestützte Smart Contracts",
-            "1": "Dezentrale KI-Systeme",
-            "2": "ML-Modellintegration",
-            "3": "Intelligente Orakel"
+            "0": "3D-Erlebnisse im Browser",
+            "1": "Spiele und Mechaniken mit Preisen",
+            "2": "Digitale Medien mit eigener Redaktion",
+            "3": "Kreativdirektion mit Moon Guides"
           }
         }
       }
     },
     "training": {
-      "badge": "Berufliche Weiterentwicklung",
-      "title": "KI- und Web3-Schulungsprogramme",
-      "description": "Befähigen Sie Ihr Team mit modernsten Fähigkeiten in KI- und Web3-Technologien durch unsere umfassenden Schulungsprogramme.",
-      "learnMore": "Mehr Erfahren",
+      "badge": "Schulungen",
+      "title": "Praxis-Workshops zu KI",
+      "description": "Für Teams, die KI in ihrer echten Arbeit nutzen wollen, mit eigenen Daten und Tools. Ohne Fülltheorie.",
+      "learnMore": "Programm ansehen",
       "items": {
         "0": {
-          "title": "KI-Grundlagen",
-          "description": "Beherrschen Sie die Grundlagen der künstlichen Intelligenz, des maschinellen Lernens und des Deep Learning. Perfekt für Teams, die ihre KI-Reise beginnen.",
+          "title": "KI für Business-Teams",
+          "description": "Wie man Sprachmodelle, Agenten und Automatisierungen in Vertrieb, Betrieb und Marketing nutzt. Jeder geht mit einem laufenden Ablauf auf eigenen Daten nach Hause.",
           "features": {
-            "0": "Machine-Learning-Grundlagen",
-            "1": "Neuronale Netze",
-            "2": "KI-Modellentwicklung",
-            "3": "Praktische Anwendungen"
+            "0": "Prompts und Agenten für echte Aufgaben",
+            "1": "Automatisierungen mit WhatsApp und Tabellen",
+            "2": "Daten: was messen und wie lesen",
+            "3": "Kriterien für die Toolauswahl"
           }
         },
         "1": {
-          "title": "Web3-Entwicklungsschulung",
-          "description": "Experten-Blockchain-Entwicklung, Smart-Contract-Programmierung und umfassende Sicherheitsauditierung. Aufbau sicherer und skalierbarer dezentraler Lösungen.",
-          "features": {
-            "0": "Maßgeschneiderte Blockchain-Lösungen",
-            "1": "Smart-Contract-Entwicklung",
-            "2": "Sicherheitsauditierung",
-            "3": "DApp-Architektur und -Design"
-          }
-        },
-        "2": {
-          "title": "KI-Web3-Integrationsschulung",
-          "description": "Kombinieren Sie die Kraft der KI mit Blockchain-Technologie. Wir entwickeln intelligente dezentrale Systeme, die maschinelles Lernen und Smart Contracts für innovative Lösungen nutzen.",
-          "whatYouGet": "Was Sie Bekommen:",
-          "features": {
-            "0": "KI-gestützte Smart Contracts",
-            "1": "Dezentrale KI-Systeme",
-            "2": "ML-Modellintegration",
-            "3": "Intelligente Orakel"
-          }
-        },
-        "3": {
           "title": "KI für Kreative",
-          "description": "Beherrschen Sie modernste KI-Tools für kreative Arbeit. Lernen Sie, Midjourney, ChatGPT, Eleven Labs und mehr zu nutzen, um Ihren kreativen Workflow zu verbessern und innovative Inhalte zu produzieren.",
+          "description": "Bild, Video, Stimme und Text mit KI in einem echten Produktionsablauf. Derselbe, den wir für Promos, Avatare und Kampagnen nutzen.",
           "features": {
-            "0": "Fortgeschrittenes Midjourney und Runway",
-            "1": "ChatGPT für kreatives Schreiben",
-            "2": "Sprach-KI mit Eleven Labs",
-            "3": "Lokales Modelltraining"
+            "0": "Generative Bilder und Videos",
+            "1": "KI-Stimme und -Musik",
+            "2": "Programmatisches Video aus Code",
+            "3": "Produktionsablauf und Qualitätskontrolle"
           }
         }
       }
     },
     "whyChoose": {
-      "title": "Warum WAZA Wählen",
-      "description": "Unser einzigartiger Ansatz unterscheidet uns in der KI-Technologielandschaft.",
+      "title": "Warum WAZA",
+      "description": "Drei Dinge, die Sie vor der Beauftragung prüfen können.",
       "items": {
         "0": {
-          "title": "KI-Natives Fundament",
-          "description": "Anders als Anbieter, die KI-Fähigkeiten zu bestehenden Ansätzen hinzufügen, bauen wir mit künstlicher Intelligenz als grundlegendem Element."
+          "title": "In Produktion, nicht in der Demo",
+          "description": "Alles, was wir zeigen, existiert und funktioniert: Plattformen mit echten Kunden und Nutzern, keine Prototypen."
         },
         "1": {
-          "title": "Technisch-Kreative Fusion",
-          "description": "Wir integrieren technische und kreative Dimensionen von Anfang an und schaffen Lösungen, die sowohl technisch exzellent als auch emotional ansprechend sind."
+          "title": "Technik und Kreativität zusammen",
+          "description": "Mit Moon Guides decken wir Strategie, Design, Paid Media und Produktion neben dem Engineering ab."
         },
         "2": {
-          "title": "Selbst-Rekursive Verbesserung",
-          "description": "Unsere Systeme sind darauf ausgelegt, sich selbst zu verbessern und im Laufe der Zeit steigenden Wert statt Wertminderung zu liefern."
+          "title": "Prüfbare Zahlen",
+          "description": "Die KI erklärt; die Berechnungen stammen aus sichtbaren Regeln mit Quelle. Keine Black Boxes."
         }
       }
     },
     "contact": {
-      "title": "Kontaktieren Sie Uns",
-      "description": "Bereit, Ihr Unternehmen mit KI-nativer Technologie zu transformieren? Kontaktieren Sie uns heute, um Ihr Projekt zu besprechen und zu entdecken, wie WAZA Ihnen helfen kann, durch Nutzung stärker zu wachsen.",
+      "title": "Sprechen wir",
+      "description": "Schreiben Sie uns das Problem, nicht die Lösung. Wir antworten innerhalb eines Werktags.",
       "email": "info@wazalab.mx",
-      "location": "CDMX und SLP, Mexiko",
+      "location": "San Luis Potosí und Mexiko-Stadt, Mexiko",
       "form": {
         "name": "Name",
         "namePlaceholder": "Ihr Name",
@@ -200,13 +139,13 @@
         "service": "Dienstleistungsinteresse",
         "servicePlaceholder": "Wählen Sie eine Dienstleistung",
         "serviceOptions": {
-          "0": "KI-Native Entwicklung",
-          "1": "Maßgeschneiderte KI-Agenten",
-          "2": "Generative KI-Lösungen",
-          "3": "Digitales Erlebnisdesign",
-          "4": "Selbst-Rekursive Systeme",
-          "5": "Prädiktive Analytik",
-          "6": "KI-Gestützte Automatisierung"
+          "0": "Maßgeschneiderte Plattform",
+          "1": "Daten und Reports",
+          "2": "Agenten und Automatisierung",
+          "3": "Programmatischer Content",
+          "4": "Betrieb ohne Doppelerfassung",
+          "5": "Digitales Erlebnis",
+          "6": "Schulung"
         },
         "message": "Nachricht",
         "messagePlaceholder": "Erzählen Sie uns von Ihrem Projekt",
@@ -214,9 +153,9 @@
       }
     },
     "cta": {
-      "title": "Bereit, Ihr Unternehmen zu Transformieren?",
-      "description": "Kontaktieren Sie uns heute, um zu besprechen, wie WAZAs KI-native Technologie Ihrer Organisation helfen kann, durch Nutzung stärker zu wachsen.",
-      "button": "Loslegen"
+      "title": "Haben Sie ein Problem zu lösen?",
+      "description": "Erzählen Sie es uns. Wir schlagen die Lösung vor, bauen sie und bringen sie zum Laufen.",
+      "button": "Sprechen wir"
     },
     "footer": {
       "builtBy": "Erstellt von",
@@ -225,102 +164,46 @@
     "popups": {
       "close": "Schließen",
       "aiFundamentals": {
-        "title": "KI-Grundlagen-Schulung",
-        "courseDetails": "Kursdetails:",
-        "programTitle": "Umfassender KI-Grundlagenkurs",
-        "programDescription": "Ein strukturiertes Programm zum Aufbau einer soliden Grundlage in KI und maschinellem Lernen. Perfekt für technische Teams und Unternehmer, die KI-Lösungen verstehen und implementieren möchten.",
-        "programNote": "Der Kurs kombiniert theoretisches Wissen mit praktischer Übung und stellt sicher, dass die Teilnehmer ihr Gelerntes sofort auf reale Szenarien anwenden können.",
-        "modulesTitle": "Kursmodule:",
+        "title": "KI für Business-Teams",
+        "courseDetails": "Workshop-Details:",
+        "programTitle": "Praxis-Workshop KI für Teams",
+        "programDescription": "Ein kurzes Programm für Vertriebs-, Betriebs- und Marketingteams, die KI in der täglichen Arbeit nutzen wollen. Wir arbeiten mit Ihren echten Daten und Tools.",
+        "programNote": "Jede Sitzung endet mit etwas, das funktioniert: ein Prompt, eine Automatisierung oder ein Report, den das Team am nächsten Tag weiter nutzt.",
+        "modulesTitle": "Sitzungen:",
         "modules": {
-          "0": "Einführung in Machine-Learning-Algorithmen",
-          "1": "Deep Learning und Neuronale Netze",
-          "2": "Modelltraining und -bewertung",
-          "3": "KI-Projektimplementierung",
-          "4": "Best Practices und Ethik in der KI"
+          "0": "Sprachmodelle: was sie gut können und was nicht",
+          "1": "Prompts und Agenten für echte Aufgaben",
+          "2": "Automatisierungen mit WhatsApp und Tabellen",
+          "3": "Daten: was messen und wie lesen",
+          "4": "Tools wählen, ohne sich festzulegen"
         },
         "duration": "Dauer:",
-        "durationValue": "8 Wochen (4 Stunden/Woche)",
+        "durationValue": "4 Wochen (2 Stunden pro Woche)",
         "format": "Format:",
-        "formatValue": "Online-Live-Sitzungen + Praktische Workshops",
+        "formatValue": "Live-Sitzungen + Übungen mit eigenen Daten",
         "prerequisites": "Voraussetzungen:",
-        "prerequisitesValue": "Grundlegende Programmierkenntnisse"
-      },
-      "web3Dev": {
-        "title": "Web3-Entwicklungsschulung",
-        "courseDetails": "Kursdetails:",
-        "programTitle": "Professionelles Web3-Entwicklungsprogramm",
-        "programDescription": "Ein intensiver Kurs über Blockchain-Technologie, Smart-Contract-Entwicklung und dezentrale Anwendungsarchitektur. Konzipiert für Entwickler und technische Teams, die in den Web3-Bereich einsteigen.",
-        "programNote": "Die Teilnehmer bauen echte dezentrale Anwendungen und Smart Contracts und sammeln praktische Erfahrung mit aktuellen Web3-Technologien und Best Practices.",
-        "modulesTitle": "Kursmodule:",
-        "modules": {
-          "0": "Grundlagen der Blockchain-Technologie",
-          "1": "Smart-Contract-Entwicklung mit Solidity",
-          "2": "DApp-Architektur und -Entwicklung",
-          "3": "Web3.js- und Ethers.js-Integration",
-          "4": "Sicherheits-Best-Practices"
-        },
-        "duration": "Dauer:",
-        "durationValue": "10 Wochen (6 Stunden/Woche)",
-        "format": "Format:",
-        "formatValue": "Online-Live-Sitzungen + Projektbasiertes Lernen",
-        "prerequisites": "Voraussetzungen:",
-        "prerequisitesValue": "JavaScript-Programmiererfahrung"
-      },
-      "aiWeb3Integration": {
-        "title": "KI-Web3-Integrationsschulung",
-        "courseDetails": "Kursdetails:",
-        "programTitle": "Fortgeschrittener Integrationskurs",
-        "programDescription": "Ein hochmodernes Programm zur Integration von KI- und Blockchain-Technologien. Lernen Sie, intelligente dezentrale Systeme zu bauen, die die Kraft der KI mit der Sicherheit und Transparenz der Blockchain kombinieren.",
-        "programNote": "Dieser fortgeschrittene Kurs behandelt die neuesten Techniken zur Erstellung KI-gestützter Smart Contracts, dezentraler KI-Modelle und blockchainbasierter Machine-Learning-Systeme.",
-        "modulesTitle": "Kursmodule:",
-        "modules": {
-          "0": "KI-Modelle in Blockchain-Umgebungen",
-          "1": "Dezentrales KI-Training und -Inferenz",
-          "2": "Smart-Orakel-Entwicklung und -Integration",
-          "3": "Datenschutzbewahrende KI auf Blockchain",
-          "4": "Fortgeschrittene Systemarchitekturmuster"
-        },
-        "duration": "Dauer:",
-        "durationValue": "12 Wochen (8 Stunden/Woche)",
-        "format": "Format:",
-        "formatValue": "Online-Live-Sitzungen + Fortgeschrittene Projekte",
-        "prerequisites": "Voraussetzungen:",
-        "prerequisitesValue": "KI-Grundlagen- und Web3-Entwicklungskurse oder gleichwertige Erfahrung"
+        "prerequisitesValue": "Keine. Ein echtes Problem aus der Arbeit mitbringen."
       },
       "aiCreatives": {
-        "title": "KI für Kreative - Schulung",
-        "courseDetails": "Kursdetails:",
-        "programTitle": "Kreative KI-Tools Meisterprogramm",
-        "programDescription": "Ein immersiver Kurs für kreative Fachleute in Unterhaltung und Werbung. Lernen Sie, KI-Tools zu nutzen, um Ihren kreativen Workflow zu verbessern und hochmoderne Inhalte zu produzieren.",
-        "programNote": "Von der Bildgenerierung bis zur Sprachsynthese - beherrschen Sie die Tools, die kreative Branchen revolutionieren. Lernen Sie, verschiedene KI-Modelle anzupassen und zu kombinieren, um einzigartige Ergebnisse zu erzielen.",
-        "modulesTitle": "Kursmodule:",
+        "title": "KI für Kreative",
+        "courseDetails": "Workshop-Details:",
+        "programTitle": "Kreative Produktion mit KI",
+        "programDescription": "Bild, Video, Stimme und Text mit KI in einem echten Produktionsablauf: demselben, den wir mit Moon Guides für Promos, Avatare und Kampagnen nutzen.",
+        "programNote": "Flexibel: vom 4-Stunden-Workshop bis zum 40-Stunden-Programm mit Abschlussprojekt.",
+        "modulesTitle": "Module:",
         "modules": {
-          "0": "Fortgeschrittene Midjourney- und Runway-Techniken",
-          "1": "ChatGPT für kreatives Schreiben und Konzepte",
-          "2": "Sprach-KI mit Eleven Labs",
-          "3": "Lokales Modelltraining und -anpassung",
-          "4": "Integration des kreativen Workflows"
+          "0": "Generative Bilder und Art Direction",
+          "1": "Generatives und programmatisches Video",
+          "2": "KI-Stimme und -Musik",
+          "3": "Unterstütztes Texten, Skript und Storyboard",
+          "4": "Qualitätskontrolle und Rechte"
         },
         "duration": "Dauer:",
-        "durationValue": "Flexibel (4-40 Stunden)",
+        "durationValue": "Flexibel, 4 bis 40 Stunden",
         "format": "Format:",
-        "formatValue": "Online-Live-Sitzungen + Praktische Workshops",
+        "formatValue": "Live-Sitzungen + praktische Workshops",
         "prerequisites": "Voraussetzungen:",
-        "prerequisitesValue": "Grundlegende Kenntnisse kreativer Software"
-      },
-      "aiNative": {
-        "title": "Intelligente Geschäftslösungen",
-        "howItWorks": "So Funktioniert Es:",
-        "exampleTitle": "Beispiel: Ein Intelligenter Restaurant-Helfer",
-        "exampleDescription": "Stellen Sie sich ein System vor, das einem Restaurant hilft, reibungslos zu funktionieren. Es lernt, wann die Stoßzeiten sind, wie viel Essen bestellt werden muss und wie viele Mitarbeiter jeden Tag benötigt werden. Wie ein hilfreicher Manager, der mit der Zeit besser in seinem Job wird!",
-        "exampleNote": "Das System erkennt Muster - zum Beispiel, dass Sie an Regentagen mehr Kunden bekommen, wenn die Leute nicht kochen wollen, oder wie bestimmte Gerichte in verschiedenen Jahreszeiten beliebter sind. Es nutzt diese Informationen, um Ihnen bei der besseren Vorbereitung zu helfen.",
-        "benefitsTitle": "Vorteile, Die Sie Sehen Werden:",
-        "benefits": {
-          "0": "Weniger Lebensmittelverschwendung, weil Sie genau wissen, was Sie bestellen müssen",
-          "1": "Zufriedene Kunden, weil Sie immer vorbereitet sind",
-          "2": "Niedrigere Kosten durch bessere Personalplanung",
-          "3": "Mehr Zeit, um sich auf das Wachstum Ihres Unternehmens zu konzentrieren"
-        }
+        "prerequisitesValue": "Erfahrung in Design, Video oder Content"
       }
     }
   }

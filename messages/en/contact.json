@@ -3,7 +3,7 @@
     "hero": {
       "badge": "Get in Touch",
       "title": "Contact Us",
-      "description": "Ready to transform your digital future? We're here to help you get started with AI-native technologies."
+      "description": "Tell us the problem, not the solution. We propose, build and put it to work."
     },
     "info": {
       "email": {
@@ -20,7 +20,7 @@
       "location": {
         "title": "Location",
         "description": "Our headquarters",
-        "address": "Mexico City, Mexico"
+        "address": "San Luis Potosí and Mexico City, Mexico"
       }
     },
     "form": {
@@ -43,7 +43,7 @@
     },
     "social": {
       "title": "Connect With Us",
-      "description": "Follow us on social media to stay updated with the latest AI and Web3 news and insights."
+      "description": "Follow us to see what we are building with AI, data and Moon Guides."
     }
   }
 }

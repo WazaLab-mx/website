@@ -20,7 +20,6 @@ export default getRequestConfig(async ({ requestLocale }) => {
       ...(await import(`../messages/${typedLocale}/contact.json`)).default,
       ...(await import(`../messages/${typedLocale}/services.json`)).default,
       ...(await import(`../messages/${typedLocale}/projects.json`)).default,
-      ...(await import(`../messages/${typedLocale}/calculator.json`)).default,
       ...(await import(`../messages/${typedLocale}/docs.json`)).default,
       ...(await import(`../messages/${typedLocale}/chat.json`)).default,
       ...(await import(`../messages/${typedLocale}/serviceDetails.json`)).default,

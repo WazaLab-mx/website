@@ -3,7 +3,7 @@
     "hero": {
       "badge": "Kontakt aufnehmen",
       "title": "Kontaktieren Sie uns",
-      "description": "Bereit, Ihre digitale Zukunft zu transformieren? Wir helfen Ihnen beim Einstieg in KI-native Technologien."
+      "description": "Erzählen Sie uns das Problem, nicht die Lösung. Wir schlagen vor, bauen und bringen es zum Laufen."
     },
     "info": {
       "email": {
@@ -20,7 +20,7 @@
       "location": {
         "title": "Standort",
         "description": "Unser Hauptsitz",
-        "address": "Mexiko-Stadt, Mexiko"
+        "address": "San Luis Potosí und Mexiko-Stadt, Mexiko"
       }
     },
     "form": {
@@ -43,7 +43,7 @@
     },
     "social": {
       "title": "Verbinden Sie sich mit uns",
-      "description": "Folgen Sie uns in den sozialen Medien, um über die neuesten Nachrichten und Einblicke zu KI und Web3 auf dem Laufenden zu bleiben."
+      "description": "Folgen Sie uns, um zu sehen, was wir mit KI, Daten und Moon Guides bauen."
     }
   }
 }

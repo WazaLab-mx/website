@@ -3,89 +3,86 @@
     "hero": {
       "skipLink": "Skip to main content",
       "ariaLabel": "Hero section - WAZA",
-      "title": "Practical AI for businesses that never stop.",
+      "title": "Applied AI. Real products. In production.",
       "scroll": "Scroll"
     },
     "pillars": {
       "eyebrow": "What we do",
-      "title": "Tools that work. Teams that ship.",
+      "title": "Platforms, agents and content. Built to operate.",
       "items": {
         "0": {
-          "title": "Products in production",
-          "description": "AI that delivers outcomes, not demos."
+          "title": "Custom platforms",
+          "description": "Portals, directories and internal tools on live data: sales, social, reviews, operations."
         },
         "1": {
-          "title": "Tailored development",
-          "description": "If it doesn't exist, we build it. If it does, we adapt it."
+          "title": "Agents and automation",
+          "description": "WhatsApp and Instagram bots that answer and qualify leads. Flows that capture once, not four times."
         },
         "2": {
-          "title": "Practical training",
-          "description": "Your team masters the tools, not the other way around."
+          "title": "Programmatic content",
+          "description": "Videos, reports and campaigns generated from code and data, not by hand."
         }
       }
     },
     "impact": {
-      "eyebrow": "Why teams pick us",
-      "title": "Real AI. Real outcomes.",
+      "eyebrow": "How we work",
+      "title": "Fast, on real data, with a creative partner.",
       "items": {
         "0": {
-          "value": "End-to-end",
-          "label": "From concept to production"
+          "value": "2 weeks",
+          "label": "From brief to platform in production"
         },
         "1": {
-          "value": "< 30d",
-          "label": "From kickoff to first deploy"
+          "value": "×30",
+          "label": "Community grown in under a year"
         },
         "2": {
-          "value": "100%",
-          "label": "Focus on practical AI"
+          "value": "Moon Guides",
+          "label": "Creative and media partner on every project"
         }
       }
     },
     "work": {
-      "eyebrow": "Selected work",
-      "title": "Built for scale.",
+      "eyebrow": "Projects in production",
+      "title": "What is already running.",
       "viewAll": "All projects",
       "items": {
         "0": {
-          "description": "The curated guide to San Luis Potosí: directory, calendar and community."
+          "description": "The curated guide to San Luis Potosí: directory, calendar and open data for AI agents."
         },
         "1": {
           "description": "Independent media for contemporary Mexican regional music."
         },
         "2": {
-          "description": "Roster, dates, contracts and payments for music managers."
+          "description": "Roster, dates, contracts and payments for music managers and labels."
+        },
+        "3": {
+          "description": "Marketing platform for restaurant groups: sales, ads, content and reviews in one portal."
         }
       }
     },
     "services": {
-      "eyebrow": "How we work",
-      "title": "Three ways to partner with us.",
+      "eyebrow": "Three ways to work together",
+      "title": "Build, operate, train.",
       "items": {
         "0": {
           "title": "Build",
-          "description": "Custom AI products and tools, designed and shipped end-to-end for your business."
+          "description": "We design and develop the whole product: data, AI, interface and deployment."
         },
         "1": {
-          "title": "Train",
-          "description": "Hands-on workshops so your team owns the tools and keeps shipping."
+          "title": "Operate",
+          "description": "We keep it alive with reports, automations and weekly improvements, together with Moon Guides."
         },
         "2": {
-          "title": "Partner",
-          "description": "Ongoing collaboration to scale what works and launch what's next."
+          "title": "Train",
+          "description": "Hands-on workshops so your team uses AI in their real work, on their own data."
         }
       }
     },
-    "tool": {
-      "eyebrow": "Free tool",
-      "title": "Is your business ready for AI?",
-      "description": "A 10-question calculator. Personalized ROI report in under 2 minutes.",
-      "button": "Try the calculator"
-    },
     "cta": {
-      "title": "Let's build something.",
-      "description": "Tell us what you need. We'll show you what's possible.",
-      "button": "Start a project"
+      "title": "Tell us the problem.",
+      "description": "We propose the solution, build it and put it to work.",
+      "button": "Let's talk"
     }
   }
 }

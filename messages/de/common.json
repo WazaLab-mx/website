@@ -1,21 +1,20 @@
 {
   "common": {
     "nav": {
-      "services": "Dienstleistungen",
+      "services": "Leistungen",
       "projects": "Projekte",
-      "calculator": "Rechner",
       "about": "Über uns",
-      "getStarted": "Loslegen",
-      "home": "Startseite",
+      "getStarted": "Sprechen wir",
+      "home": "Start",
       "contact": "Kontakt"
     },
     "footer": {
-      "tagline": "Praktische KI für Unternehmen, die nie stillstehen.",
+      "tagline": "Angewandte KI. Echte Produkte. In Produktion.",
       "servicesTitle": "Dienstleistungen",
-      "products": "Produkte",
-      "customDevelopment": "Individuelle Entwicklung",
-      "consulting": "Beratung",
-      "training": "Schulung",
+      "products": "Plattformen",
+      "customDevelopment": "Agenten und Automatisierung",
+      "consulting": "Daten und Reports",
+      "training": "Schulungen",
       "resourcesTitle": "Ressourcen",
       "projects": "Projekte",
       "documentation": "Dokumentation",
@@ -35,30 +34,30 @@
       "goToProject": "Zum Projekt {number}"
     },
     "metadata": {
-      "title": "WAZA - Technologie, die durch Nutzung stärker wird",
-      "description": "WAZA entwickelt KI-native Systeme, die sich kontinuierlich weiterentwickeln, anpassen und verbessern und statische Produkte in lebendige Ökosysteme verwandeln."
+      "title": "WAZA - Angewandte KI, echte Produkte, in Produktion",
+      "description": "WAZA ist ein KI-Entwicklungslabor in Mexiko. Plattformen, Agenten, Daten und programmatischer Content für Unternehmen, Medien und Agenturen, in Partnerschaft mit Moon Guides."
     },
     "operatingModel": {
       "title": "Unser",
       "titleHighlight": "Betriebsmodell",
-      "description": "Wir haben unsere Arbeitsweise neu organisiert, um jedes Engagement auf Ergebnisse auszurichten. Drei Säulen leiten alles, was wir bauen.",
-      "practiceAreas": "Praxisbereiche",
-      "practiceAreasDesc": "Fokussierte Teams, die End-to-End zusammenarbeiten.",
-      "practiceItem1": "KI-Native Systeme (Agenten, Automatisierung, Daten)",
-      "practiceItem2": "Intelligente Erfahrungen (Personalisierung, UX)",
-      "practiceItem3": "Strategie & Befähigung (Roadmaps, Schulung)",
-      "waysOfWorking": "Arbeitsweisen",
-      "waysOfWorkingDesc": "Auf Geschwindigkeit, Qualität und Lernen ausgelegt.",
-      "waysItem1": "Ergebnisorientierte Sprints mit messbaren KPIs",
-      "waysItem2": "Eingebettete Zusammenarbeit mit Ihrem Team",
-      "waysItem3": "Kontinuierliche Evolution statt großer Umschreibungen",
-      "outcomesHome": "Ergebnisse, zu denen wir uns verpflichten",
-      "outcomesAbout": "Zugesagte Ergebnisse",
-      "outcomesDesc": "Wert, der sich durch Nutzung potenziert.",
-      "outcomesItem1": "Sich selbst verbessernde Plattformen, die täglich besser werden",
-      "outcomesItem2": "Klare Auswirkungen auf Wachstum, Kosten und Erfahrung",
-      "outcomesItem3": "Zukunftssichere Grundlagen, keine fragilen Features",
-      "seeDetails": "Details unter Über uns"
+      "description": "So arbeiten wir in jedem Projekt, vom Briefing bis zur Produktion. Drei Säulen, kein Blendwerk.",
+      "practiceAreas": "Was wir bauen",
+      "practiceAreasDesc": "Ein kleines Team, das das ganze Produkt abdeckt.",
+      "practiceItem1": "Plattformen und Daten (Portale, Verzeichnisse, Reports)",
+      "practiceItem2": "Agenten und Automatisierung (WhatsApp, Instagram, Betrieb)",
+      "practiceItem3": "Programmatischer Content und Schulungen",
+      "waysOfWorking": "Wie wir arbeiten",
+      "waysOfWorkingDesc": "Schnell, mit echten Daten und Moon Guides an der Seite.",
+      "waysItem1": "Erste Version in Wochen in Produktion",
+      "waysItem2": "Wöchentliche Verbesserungen aus Daten und echter Nutzung",
+      "waysItem3": "Strategie, Design und Paid Media mit Moon Guides",
+      "outcomesHome": "Was wir liefern",
+      "outcomesAbout": "Was wir liefern",
+      "outcomesDesc": "Dinge, die genutzt werden, keine Demos.",
+      "outcomesItem1": "Produkte in Produktion mit echten Nutzern",
+      "outcomesItem2": "Reports, die in einer Entscheidung enden",
+      "outcomesItem3": "Zahlen mit Quelle, die sich prüfen lassen",
+      "seeDetails": "Mehr unter Über uns"
     }
   }
 }

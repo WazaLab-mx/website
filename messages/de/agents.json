@@ -20,36 +20,44 @@
     },
     "about": {
       "title": "Über WAZA",
-      "description": "WAZA entwickelt praktische KI-Tools und maßgeschneiderte Entwicklung für Unternehmen. KI-native Produkte, individuelle Entwicklung, Beratung und Schulung. Mit Sitz in Mexiko (CDMX & SLP).",
+      "description": "WAZA ist ein KI-Entwicklungslabor in Mexiko. Es baut und betreibt Plattformen, Agenten, Reports und programmatischen Content für Unternehmen, Medien und Agenturen, in Partnerschaft mit Moon Guides (Kreativstudio). Sitz: San Luis Potosí und Mexiko-Stadt.",
       "email": "E-Mail",
       "location": "Standort",
-      "locationValue": "Mexiko-Stadt und San Luis Potosí, Mexiko"
+      "locationValue": "San Luis Potosí und Mexiko-Stadt, Mexiko"
     },
     "projects": {
-      "title": "Vorzeigeprojekte",
-      "viewAll": "Alle 22 Projekte ansehen",
+      "title": "Ausgewählte Projekte",
+      "viewAll": "Alle Projekte ansehen",
       "items": {
-        "0": { "desc": "KI-Agent mit über 20 Tool-Integrationen" },
-        "1": { "desc": "Intelligentes Budgetmanagement (10.000+ Nutzer)" },
-        "2": { "desc": "Claude Code Subagenten-Generierungstool" },
-        "3": { "desc": "KI-gestützter Werbebrief-Generator" },
-        "4": { "desc": "KI-Anzeigenrecherche für Facebook & TikTok" }
+        "0": {
+          "desc": "Kuratierter Guide für San Luis Potosí mit offenen Daten für Agenten (MCP, CLI)"
+        },
+        "1": {
+          "desc": "Marketing-Plattform für Restaurantgruppen: Verkäufe, Anzeigen, Content und Bewertungen"
+        },
+        "2": {
+          "desc": "Roster, Verträge, Tantiemen und Abrechnungen für Manager und Labels"
+        },
+        "3": {
+          "desc": "Unabhängiges Medium für mexikanische Regionalmusik mit KI-Konzertrouten"
+        },
+        "4": {
+          "desc": "KI-Generator für Werbebriefings"
+        }
       }
     },
     "services": {
       "title": "Dienstleistungen",
       "viewAll": "Alle Dienstleistungen ansehen",
       "items": [
-        "Intelligente Geschäftslösungen",
-        "Persönliche KI-Assistenten",
-        "Intelligente Inhaltserstellung",
-        "Verbesserung der Kundenerfahrung",
-        "Geschäftswachstumstools",
-        "Intelligente Geschäftsanalysen",
-        "Intelligente Arbeitsautomatisierung",
-        "KI-Agenten-Entwicklung",
-        "Web3-Entwicklung",
-        "KI-Web3-Integration"
+        "Maßgeschneiderte Plattformen",
+        "Daten und Reports, die entscheiden",
+        "Agenten und Automatisierung",
+        "Programmatischer Content",
+        "Betrieb ohne Doppelerfassung",
+        "Erlebnisse, die in Erinnerung bleiben",
+        "Schulung: KI für Teams",
+        "Schulung: KI für Kreative"
       ]
     },
     "pricing": {
@@ -57,11 +65,26 @@
       "viewAll": "Preisdetails ansehen",
       "popularBadge": "Beliebt",
       "items": {
-        "0": { "name": "MVP Fast-Lane", "duration": "6-10 Wochen" },
-        "1": { "name": "Wachstums-Retainer", "duration": "Fortlaufend" },
-        "2": { "name": "Entdeckungs-Sprint", "duration": "1 Woche" },
-        "3": { "name": "À-la-carte-Features", "duration": "Modular" },
-        "4": { "name": "Premium-Support", "duration": "24/7" }
+        "0": {
+          "name": "MVP Fast-Lane",
+          "duration": "6-10 Wochen"
+        },
+        "1": {
+          "name": "Wachstums-Retainer",
+          "duration": "Fortlaufend"
+        },
+        "2": {
+          "name": "Entdeckungs-Sprint",
+          "duration": "1 Woche"
+        },
+        "3": {
+          "name": "À-la-carte-Features",
+          "duration": "Modular"
+        },
+        "4": {
+          "name": "Premium-Support",
+          "duration": "24/7"
+        }
       }
     },
     "openclaw": {
@@ -73,7 +96,12 @@
       "copied": "Kopiert!",
       "viewSkill": "SKILL.md anzeigen",
       "whatIncludes": "Was Ihr Agent bekommt:",
-      "includes": ["10 Dienste und Preispläne", "22 Projektreferenzen", "Kontakt- und FAQ-Daten", "Links zu llms.txt und llms-full.txt"]
+      "includes": [
+        "6 Leistungen und 5 Pläne",
+        "Projekte in Produktion mit Links",
+        "Kontaktdaten und FAQ",
+        "Links zu llms.txt und llms-full.txt"
+      ]
     },
     "cta": {
       "title": "Integration & API",

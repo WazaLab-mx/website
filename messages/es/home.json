@@ -3,89 +3,86 @@
     "hero": {
       "skipLink": "Saltar al contenido principal",
       "ariaLabel": "Sección principal - WAZA",
-      "title": "IA práctica para negocios que no se detienen.",
+      "title": "IA aplicada. Productos reales. En producción.",
       "scroll": "Explorar"
     },
     "pillars": {
       "eyebrow": "Qué hacemos",
-      "title": "Herramientas que funcionan. Equipos que entregan.",
+      "title": "Plataformas, agentes y contenido. Hechos para operar.",
       "items": {
         "0": {
-          "title": "Productos en producción",
-          "description": "IA que entrega resultados, no demos."
+          "title": "Plataformas a medida",
+          "description": "Portales, directorios y herramientas internas con datos vivos: ventas, redes, reseñas, operación."
         },
         "1": {
-          "title": "Desarrollo a medida",
-          "description": "Si no existe, lo construimos. Si existe, lo adaptamos."
+          "title": "Agentes y automatización",
+          "description": "Bots de WhatsApp e Instagram que atienden y califican leads. Flujos que capturan una vez, no cuatro."
         },
         "2": {
-          "title": "Capacitación práctica",
-          "description": "Tu equipo domina las herramientas, no al revés."
+          "title": "Contenido programático",
+          "description": "Videos, reportes y campañas que se generan con código y datos, no a mano."
         }
       }
     },
     "impact": {
-      "eyebrow": "Por qué nos eligen",
-      "title": "IA real. Resultados reales.",
+      "eyebrow": "Cómo trabajamos",
+      "title": "Rápido, con datos reales y con un socio creativo.",
       "items": {
         "0": {
-          "value": "End-to-end",
-          "label": "Del concepto a producción"
+          "value": "2 semanas",
+          "label": "De brief a plataforma en producción"
         },
         "1": {
-          "value": "< 30d",
-          "label": "De kickoff a primer deploy"
+          "value": "×30",
+          "label": "Comunidad multiplicada en menos de un año"
         },
         "2": {
-          "value": "100%",
-          "label": "Enfoque en IA práctica"
+          "value": "Moon Guides",
+          "label": "Socio creativo y de medios en cada proyecto"
         }
       }
     },
     "work": {
-      "eyebrow": "Trabajo seleccionado",
-      "title": "Hecho para escalar.",
+      "eyebrow": "Proyectos en producción",
+      "title": "Lo que ya está funcionando.",
       "viewAll": "Todos los proyectos",
       "items": {
         "0": {
-          "description": "La guía curada de San Luis Potosí: directorio, agenda y comunidad."
+          "description": "La guía curada de San Luis Potosí: directorio, agenda y datos abiertos para agentes IA."
         },
         "1": {
           "description": "Medio independiente de música regional mexicana contemporánea."
         },
         "2": {
-          "description": "Roster, fechas, contratos y cobros para managers musicales."
+          "description": "Roster, fechas, contratos y cobros para managers y sellos musicales."
+        },
+        "3": {
+          "description": "Plataforma de marketing para grupos de restaurantes: ventas, pauta, contenido y reseñas en un portal."
         }
       }
     },
     "services": {
-      "eyebrow": "Cómo trabajamos",
-      "title": "Tres formas de colaborar.",
+      "eyebrow": "Tres formas de colaborar",
+      "title": "Construir, operar, capacitar.",
       "items": {
         "0": {
           "title": "Construir",
-          "description": "Productos y herramientas de IA a medida, diseñados y entregados end-to-end para tu negocio."
+          "description": "Diseñamos y desarrollamos el producto completo: datos, IA, interfaz y despliegue."
         },
         "1": {
-          "title": "Capacitar",
-          "description": "Talleres prácticos para que tu equipo domine las herramientas y siga entregando."
+          "title": "Operar",
+          "description": "Lo mantenemos vivo con reportes, automatizaciones y mejoras semanales, junto con Moon Guides."
         },
         "2": {
-          "title": "Asociarse",
-          "description": "Colaboración continua para escalar lo que funciona y lanzar lo siguiente."
+          "title": "Capacitar",
+          "description": "Talleres prácticos para que tu equipo use IA en su trabajo real, con sus propios datos."
         }
       }
     },
-    "tool": {
-      "eyebrow": "Herramienta gratuita",
-      "title": "¿Tu negocio está listo para la IA?",
-      "description": "Una calculadora de 10 preguntas. Reporte de ROI personalizado en menos de 2 minutos.",
-      "button": "Probar la calculadora"
-    },
     "cta": {
-      "title": "Construyamos algo.",
-      "description": "Dinos qué necesitas. Te mostramos lo que es posible.",
-      "button": "Iniciar proyecto"
+      "title": "Cuéntanos el problema.",
+      "description": "Nosotros proponemos la solución, la construimos y la ponemos a trabajar.",
+      "button": "Hablemos"
     }
   }
 }

@@ -1,195 +1,134 @@
 {
   "services": {
     "banner": {
-      "text": "We've updated our operating model to better align outcomes with delivery. Learn how we work in",
-      "link": "About → Operating Model"
+      "text": "We work with Moon Guides, a creative studio, on every project. See how in",
+      "link": "About → How we work"
     },
     "hero": {
-      "badge": "AI-Native Technology",
-      "title": "Our Services",
-      "description": "Discover how WAZA's AI-native technology can transform your business with our comprehensive suite of services.",
-      "cta": "Get Started"
+      "badge": "Services",
+      "title": "What we build",
+      "description": "Platforms, data, agents and content for businesses, media and agencies. From brief to production, with Moon Guides as creative partner.",
+      "cta": "Let's talk"
     },
     "grid": {
-      "title": "How We Can Help Your Business",
-      "description": "Smart solutions that learn and improve over time, making your business more efficient and successful every day.",
-      "learnMore": "Learn More",
-      "whatYouGet": "What You Get:",
+      "title": "Six things we do well",
+      "description": "Every service comes from a product already operating with real clients. Ask for the case.",
+      "learnMore": "See details",
+      "whatYouGet": "What's included:",
       "items": {
         "0": {
-          "title": "Smart Business Solutions",
-          "description": "We create smart systems that understand your business and help it run better. Like having a super-smart assistant that learns your preferences and gets better at helping you every day.",
+          "title": "Custom platforms",
+          "description": "Portals, directories and internal tools on your live data. From the database schema to deployment, multilingual and responsive from the start.",
           "features": {
-            "0": "Systems that learn your business needs",
-            "1": "Automatic improvements over time",
-            "2": "Easy-to-use smart features",
-            "3": "Time-saving automation"
+            "0": "Design, data, interface and deployment",
+            "1": "Multilingual and responsive from day one",
+            "2": "Integrations: POS, Meta, WhatsApp, Google",
+            "3": "Data layer for AI agents (MCP, CLI)"
           }
         },
         "1": {
-          "title": "Personal AI Assistants",
-          "description": "Imagine having a smart assistant that knows exactly how you like things done. Our AI assistants learn your preferences and help make your work easier and more efficient.",
+          "title": "Data and reports that decide",
+          "description": "Weekly and monthly reports that cross sales, ads, content and reviews and end in a concrete recommendation.",
           "features": {
-            "0": "Personalized help for your needs",
-            "1": "Smart task management",
-            "2": "Helpful suggestions and reminders",
-            "3": "Easy communication and support"
+            "0": "POS sales × content and ads",
+            "1": "What to scale, fix or switch off",
+            "2": "Reviews by location, explained by AI",
+            "3": "Portals per brand and per client"
           }
         },
         "2": {
-          "title": "Smart Content Creation",
-          "description": "Let AI help you create amazing content for your business. From social media posts to marketing materials, our tools learn your style and help you create content that connects with your audience.",
+          "title": "Agents and automation",
+          "description": "WhatsApp and Instagram bots that answer, qualify leads and alert the team. Agents connected to your systems, not generic chatbots.",
           "features": {
-            "0": "Content that matches your brand",
-            "1": "Ideas tailored to your audience",
-            "2": "Time-saving content tools",
-            "3": "Easy-to-use creation tools"
+            "0": "One inbox for WhatsApp + Instagram",
+            "1": "AI lead qualification",
+            "2": "Automatic alerts and follow-up",
+            "3": "Agents with access to your data"
           }
         },
         "3": {
-          "title": "Customer Experience Enhancement",
-          "description": "Make your customers happier with personalized experiences. Our tools learn what your customers like and help you provide better service that keeps them coming back.",
+          "title": "Programmatic content",
+          "description": "Videos, reports and pieces generated from code and data. Promos, explainers and avatars in days, with versions per language and format.",
           "features": {
-            "0": "Personalized customer service",
-            "1": "Smart customer insights",
-            "2": "Better customer satisfaction",
-            "3": "Easy-to-use customer tools"
+            "0": "Videos rendered from code",
+            "1": "AI-generated voice and music",
+            "2": "Versions per language and format",
+            "3": "Avatars and automated social media"
           }
         },
         "4": {
-          "title": "Business Growth Tools",
-          "description": "Tools that help your business grow smarter and stronger. Our systems learn from your business operations and help you make better decisions for continued success.",
+          "title": "Operations without re-typing",
+          "description": "Orders captured with a phone camera, sales routes built by the map, bank statements turned into Excel. Less manual capture, fewer errors.",
           "features": {
-            "0": "Smart business insights",
-            "1": "Growth recommendations",
-            "2": "Performance tracking",
-            "3": "Easy-to-understand reports"
+            "0": "OCR for documents, tickets and orders",
+            "1": "Optimised routes and visits",
+            "2": "Integration with ERP and spreadsheets",
+            "3": "WhatsApp alerts and confirmations"
           }
         },
         "5": {
-          "title": "Smart Business Insights",
-          "description": "Get helpful insights about your business future. Our tools analyze your business data and help you make smart decisions by showing you what might happen next.",
+          "title": "Experiences people remember",
+          "description": "Websites you walk through, offices that are a video game, games with real prizes and media with their own editorial voice. For when the brand needs to stand out.",
           "features": {
-            "0": "Future trend predictions",
-            "1": "Real-time business updates",
-            "2": "Smart recommendations",
-            "3": "Easy-to-read reports"
-          }
-        },
-        "6": {
-          "title": "Smart Work Automation",
-          "description": "Let AI handle your routine tasks while you focus on growing your business. Our automation tools learn your processes and help make your work easier and more efficient.",
-          "features": {
-            "0": "Time-saving automation",
-            "1": "Smart task management",
-            "2": "Easy process handling",
-            "3": "Helpful progress updates"
-          }
-        },
-        "7": {
-          "title": "AI Agents Development",
-          "description": "Custom AI agents tailored to your specific business needs. We develop intelligent agents that learn, adapt, and enhance your operations through continuous interaction and improvement.",
-          "features": {
-            "0": "Custom-built AI agents",
-            "1": "Adaptive learning systems",
-            "2": "Integration with existing tools",
-            "3": "Continuous optimization"
-          }
-        },
-        "8": {
-          "title": "Web3 Development Training",
-          "description": "Expert blockchain development, smart contract programming, and comprehensive security auditing services. Building secure and scalable decentralized solutions.",
-          "features": {
-            "0": "Custom blockchain solutions",
-            "1": "Smart contract development",
-            "2": "Security auditing",
-            "3": "DApp architecture & design"
-          }
-        },
-        "9": {
-          "title": "AI-Web3 Integration Training",
-          "description": "Combine the power of AI with blockchain technology. We develop intelligent decentralized systems that leverage machine learning and smart contracts for innovative solutions.",
-          "features": {
-            "0": "AI-powered smart contracts",
-            "1": "Decentralized AI systems",
-            "2": "ML model integration",
-            "3": "Intelligent oracles"
+            "0": "3D experiences in the browser",
+            "1": "Games and mechanics with prizes",
+            "2": "Digital media with an editorial voice",
+            "3": "Creative direction with Moon Guides"
           }
         }
       }
     },
     "training": {
-      "badge": "Professional Development",
-      "title": "AI & Web3 Training Programs",
-      "description": "Empower your team with cutting-edge skills in AI and Web3 technologies through our comprehensive training programs.",
-      "learnMore": "Learn More",
+      "badge": "Training",
+      "title": "Hands-on AI workshops",
+      "description": "For teams that want to use AI in their real work, with their own data and tools. No filler theory.",
+      "learnMore": "See program",
       "items": {
         "0": {
-          "title": "AI Fundamentals",
-          "description": "Master the foundations of artificial intelligence, machine learning, and deep learning. Perfect for teams starting their AI journey.",
+          "title": "AI for business teams",
+          "description": "How to use language models, agents and automations in sales, operations and marketing. Everyone leaves with a flow running on their own data.",
           "features": {
-            "0": "Machine Learning Basics",
-            "1": "Neural Networks",
-            "2": "AI Model Development",
-            "3": "Practical Applications"
+            "0": "Prompts and agents for real tasks",
+            "1": "Automations with WhatsApp and spreadsheets",
+            "2": "Data: what to measure and how to read it",
+            "3": "Criteria for choosing tools"
           }
         },
         "1": {
-          "title": "Web3 Development Training",
-          "description": "Expert blockchain development, smart contract programming, and comprehensive security auditing services. Building secure and scalable decentralized solutions.",
+          "title": "AI for creatives",
+          "description": "Image, video, voice and copy with AI in a real production flow. The one we use for promos, avatars and campaigns.",
           "features": {
-            "0": "Custom blockchain solutions",
-            "1": "Smart contract development",
-            "2": "Security auditing",
-            "3": "DApp architecture & design"
-          }
-        },
-        "2": {
-          "title": "AI-Web3 Integration Training",
-          "description": "Combine the power of AI with blockchain technology. We develop intelligent decentralized systems that leverage machine learning and smart contracts for innovative solutions.",
-          "whatYouGet": "What You Get:",
-          "features": {
-            "0": "AI-powered smart contracts",
-            "1": "Decentralized AI systems",
-            "2": "ML model integration",
-            "3": "Intelligent oracles"
-          }
-        },
-        "3": {
-          "title": "AI for Creatives",
-          "description": "Master cutting-edge AI tools for creative work. Learn to leverage Midjourney, ChatGPT, Eleven Labs, and more to enhance your creative workflow and produce innovative content.",
-          "features": {
-            "0": "Advanced Midjourney & Runway",
-            "1": "ChatGPT for Creative Writing",
-            "2": "Voice AI with Eleven Labs",
-            "3": "Local Model Training"
+            "0": "Generative image and video",
+            "1": "AI voice and music",
+            "2": "Programmatic video from code",
+            "3": "Production flow and quality control"
           }
         }
       }
     },
     "whyChoose": {
-      "title": "Why Choose WAZA",
-      "description": "Our unique approach sets us apart in the AI technology landscape.",
+      "title": "Why WAZA",
+      "description": "Three things you can verify before hiring us.",
       "items": {
         "0": {
-          "title": "AI-Native Foundation",
-          "description": "Unlike providers that add AI capabilities to existing approaches, we build with artificial intelligence as a foundational element."
+          "title": "In production, not in demos",
+          "description": "Everything we show exists and works: platforms with real clients and users, not prototypes."
         },
         "1": {
-          "title": "Technical-Creative Fusion",
-          "description": "We integrate technical and creative dimensions from the outset, creating solutions that are both technically excellent and emotionally engaging."
+          "title": "Technique and creativity together",
+          "description": "With Moon Guides we cover strategy, design, paid media and production next to the engineering."
         },
         "2": {
-          "title": "Self-Recursive Improvement",
-          "description": "Our systems are designed to improve themselves, delivering increasing value over time rather than depreciation."
+          "title": "Numbers you can audit",
+          "description": "AI explains; the calculations come from visible rules, with their source. No black boxes."
         }
       }
     },
     "contact": {
-      "title": "Get in Touch",
-      "description": "Ready to transform your business with AI-native technology? Contact us today to discuss your project and discover how WAZA can help you grow stronger through use.",
+      "title": "Let's talk",
+      "description": "Write to us with the problem, not the solution. We reply within one business day.",
       "email": "info@wazalab.mx",
-      "location": "CDMX y SLP, Mexico",
+      "location": "San Luis Potosí and Mexico City, Mexico",
       "form": {
         "name": "Name",
         "namePlaceholder": "Your name",
@@ -200,13 +139,13 @@
         "service": "Service Interest",
         "servicePlaceholder": "Select a service",
         "serviceOptions": {
-          "0": "AI-Native Development",
-          "1": "Custom AI Agents",
-          "2": "Generative AI Solutions",
-          "3": "Digital Experience Design",
-          "4": "Self-Recursive Systems",
-          "5": "Predictive Analytics",
-          "6": "AI-Powered Automation"
+          "0": "Custom platform",
+          "1": "Data and reports",
+          "2": "Agents and automation",
+          "3": "Programmatic content",
+          "4": "Operations without re-typing",
+          "5": "Digital experience",
+          "6": "Training"
         },
         "message": "Message",
         "messagePlaceholder": "Tell us about your project",
@@ -214,9 +153,9 @@
       }
     },
     "cta": {
-      "title": "Ready to Transform Your Business?",
-      "description": "Contact us today to discuss how WAZA's AI-native technology can help your organization grow stronger through use.",
-      "button": "Get Started"
+      "title": "Have a problem to solve?",
+      "description": "Tell us. We propose the solution, build it and put it to work.",
+      "button": "Let's talk"
     },
     "footer": {
       "builtBy": "Built by",
@@ -225,102 +164,46 @@
     "popups": {
       "close": "Close",
       "aiFundamentals": {
-        "title": "AI Fundamentals Training",
-        "courseDetails": "Course Details:",
-        "programTitle": "Comprehensive AI Foundation Course",
-        "programDescription": "A structured program designed to build a solid foundation in AI and machine learning. Perfect for technical teams and entrepreneurs looking to understand and implement AI solutions.",
-        "programNote": "The course combines theoretical knowledge with hands-on practice, ensuring participants can apply their learning to real-world scenarios immediately.",
-        "modulesTitle": "Course Modules:",
+        "title": "AI for business teams",
+        "courseDetails": "Workshop details:",
+        "programTitle": "Hands-on AI workshop for teams",
+        "programDescription": "A short program for sales, operations and marketing teams that want to use AI in their daily work. We work with your real data and tools.",
+        "programNote": "Every session ends with something working: a prompt, an automation or a report the team keeps using the next day.",
+        "modulesTitle": "Sessions:",
         "modules": {
-          "0": "Introduction to Machine Learning Algorithms",
-          "1": "Deep Learning and Neural Networks",
-          "2": "Model Training and Evaluation",
-          "3": "AI Project Implementation",
-          "4": "Best Practices and Ethics in AI"
+          "0": "Language models: what they do well and what they don't",
+          "1": "Prompts and agents for real tasks",
+          "2": "Automations with WhatsApp and spreadsheets",
+          "3": "Data: what to measure and how to read it",
+          "4": "Choosing tools without marrying any"
         },
         "duration": "Duration:",
-        "durationValue": "8 weeks (4 hours/week)",
+        "durationValue": "4 weeks (2 hours per week)",
         "format": "Format:",
-        "formatValue": "Online live sessions + Hands-on workshops",
+        "formatValue": "Live sessions + exercises on your own data",
         "prerequisites": "Prerequisites:",
-        "prerequisitesValue": "Basic programming knowledge"
-      },
-      "web3Dev": {
-        "title": "Web3 Development Training",
-        "courseDetails": "Course Details:",
-        "programTitle": "Professional Web3 Development Program",
-        "programDescription": "An intensive course covering blockchain technology, smart contract development, and decentralized application architecture. Designed for developers and technical teams entering the Web3 space.",
-        "programNote": "Participants will build real decentralized applications and smart contracts, gaining practical experience with current Web3 technologies and best practices.",
-        "modulesTitle": "Course Modules:",
-        "modules": {
-          "0": "Blockchain Technology Fundamentals",
-          "1": "Smart Contract Development with Solidity",
-          "2": "DApp Architecture and Development",
-          "3": "Web3.js and Ethers.js Integration",
-          "4": "Security Best Practices"
-        },
-        "duration": "Duration:",
-        "durationValue": "10 weeks (6 hours/week)",
-        "format": "Format:",
-        "formatValue": "Online live sessions + Project-based learning",
-        "prerequisites": "Prerequisites:",
-        "prerequisitesValue": "JavaScript programming experience"
-      },
-      "aiWeb3Integration": {
-        "title": "AI-Web3 Integration Training",
-        "courseDetails": "Course Details:",
-        "programTitle": "Advanced Integration Course",
-        "programDescription": "A cutting-edge program teaching the integration of AI and blockchain technologies. Learn to build intelligent decentralized systems that combine the power of AI with the security and transparency of blockchain.",
-        "programNote": "This advanced course covers the latest techniques for creating AI-powered smart contracts, decentralized AI models, and blockchain-based machine learning systems.",
-        "modulesTitle": "Course Modules:",
-        "modules": {
-          "0": "AI Models in Blockchain Environments",
-          "1": "Decentralized AI Training and Inference",
-          "2": "Smart Oracle Development and Integration",
-          "3": "Privacy-Preserving AI on Blockchain",
-          "4": "Advanced System Architecture Patterns"
-        },
-        "duration": "Duration:",
-        "durationValue": "12 weeks (8 hours/week)",
-        "format": "Format:",
-        "formatValue": "Online live sessions + Advanced projects",
-        "prerequisites": "Prerequisites:",
-        "prerequisitesValue": "AI Fundamentals and Web3 Development courses or equivalent experience"
+        "prerequisitesValue": "None. Bring a real problem from work."
       },
       "aiCreatives": {
-        "title": "AI for Creatives Training",
-        "courseDetails": "Course Details:",
-        "programTitle": "Creative AI Tools Mastery Program",
-        "programDescription": "An immersive course designed for creative professionals in entertainment and advertising. Learn to harness AI tools to enhance your creative workflow and produce cutting-edge content.",
-        "programNote": "From image generation to voice synthesis, master the tools that are revolutionizing creative industries. Learn to customize and combine different AI models to achieve unique results.",
-        "modulesTitle": "Course Modules:",
+        "title": "AI for creatives",
+        "courseDetails": "Workshop details:",
+        "programTitle": "Creative production with AI",
+        "programDescription": "Image, video, voice and copy with AI integrated into a real production flow: the same one we use for promos, avatars and campaigns with Moon Guides.",
+        "programNote": "Flexible: from a 4-hour workshop to a 40-hour program with a final project.",
+        "modulesTitle": "Modules:",
         "modules": {
-          "0": "Advanced Midjourney & Runway Techniques",
-          "1": "ChatGPT for Creative Writing & Concepts",
-          "2": "Voice AI with Eleven Labs",
-          "3": "Local Model Training & Customization",
-          "4": "Creative Workflow Integration"
+          "0": "Generative image and art direction",
+          "1": "Generative and programmatic video",
+          "2": "AI voice and music",
+          "3": "Assisted copy, script and storyboard",
+          "4": "Quality control and rights"
         },
         "duration": "Duration:",
-        "durationValue": "Flexible (4-40 hours)",
+        "durationValue": "Flexible, 4 to 40 hours",
         "format": "Format:",
-        "formatValue": "Online live sessions + Hands-on workshops",
+        "formatValue": "Live sessions + hands-on workshops",
         "prerequisites": "Prerequisites:",
-        "prerequisitesValue": "Basic creative software knowledge"
-      },
-      "aiNative": {
-        "title": "Smart Business Solutions",
-        "howItWorks": "How It Works:",
-        "exampleTitle": "Example: A Smart Restaurant Helper",
-        "exampleDescription": "Imagine a system that helps a restaurant run smoothly. It learns when the busy hours are, how much food to order, and how many staff members are needed each day. Just like a helpful manager who gets better at their job over time!",
-        "exampleNote": "The system notices patterns - like how you get more customers on rainy days when people don't want to cook, or how certain dishes are more popular during different seasons. It uses this information to help you prepare better.",
-        "benefitsTitle": "Benefits You'll See:",
-        "benefits": {
-          "0": "Less food waste because you'll know exactly what to order",
-          "1": "Happy customers because you're always prepared",
-          "2": "Lower costs through better staff scheduling",
-          "3": "More time to focus on growing your business"
-        }
+        "prerequisitesValue": "Experience in design, video or content"
       }
     }
   }

@@ -3,18 +3,17 @@
     "nav": {
       "services": "Servicios",
       "projects": "Proyectos",
-      "calculator": "Calculadora",
       "about": "Nosotros",
-      "getStarted": "Comenzar",
+      "getStarted": "Hablemos",
       "home": "Inicio",
       "contact": "Contacto"
     },
     "footer": {
-      "tagline": "IA práctica para negocios que nunca se detienen.",
+      "tagline": "IA aplicada. Productos reales. En producción.",
       "servicesTitle": "Servicios",
-      "products": "Productos",
-      "customDevelopment": "Desarrollo a medida",
-      "consulting": "Consultoría",
+      "products": "Plataformas",
+      "customDevelopment": "Agentes y automatización",
+      "consulting": "Datos y reportes",
       "training": "Capacitación",
       "resourcesTitle": "Recursos",
       "projects": "Proyectos",
@@ -35,30 +34,30 @@
       "goToProject": "Ir al proyecto {number}"
     },
     "metadata": {
-      "title": "WAZA - Tecnología que se fortalece con el uso",
-      "description": "WAZA crea sistemas nativos de IA que evolucionan, se adaptan y mejoran continuamente, transformando productos estáticos en ecosistemas vivos."
+      "title": "WAZA - IA aplicada, productos reales, en producción",
+      "description": "WAZA es un laboratorio de desarrollo con IA en México. Plataformas, agentes, datos y contenido programático para negocios, medios y agencias, en sociedad con Moon Guides."
     },
     "operatingModel": {
       "title": "Nuestro",
       "titleHighlight": "Modelo Operativo",
-      "description": "Hemos reorganizado cómo trabajamos para alinear cada proyecto con resultados. Tres pilares guían todo lo que construimos.",
-      "practiceAreas": "Áreas de Práctica",
-      "practiceAreasDesc": "Equipos enfocados que colaboran de principio a fin.",
-      "practiceItem1": "Sistemas Nativos de IA (agentes, automatización, datos)",
-      "practiceItem2": "Experiencias Inteligentes (personalización, UX)",
-      "practiceItem3": "Estrategia y Habilitación (roadmaps, capacitación)",
-      "waysOfWorking": "Formas de Trabajar",
-      "waysOfWorkingDesc": "Diseñadas para velocidad, calidad y aprendizaje.",
-      "waysItem1": "Sprints orientados a resultados con KPIs medibles",
-      "waysItem2": "Colaboración integrada con tu equipo",
-      "waysItem3": "Evolución continua en lugar de grandes reescrituras",
-      "outcomesHome": "Resultados Que Entregamos",
-      "outcomesAbout": "Resultados Comprometidos",
-      "outcomesDesc": "Valor que se multiplica con el uso.",
-      "outcomesItem1": "Plataformas que mejoran solas cada día",
-      "outcomesItem2": "Impacto claro en crecimiento, costos y experiencia",
-      "outcomesItem3": "Cimientos a prueba de futuro, no funcionalidades frágiles",
-      "seeDetails": "Ver detalles en Nosotros"
+      "description": "Así trabajamos en cada proyecto, del brief a producción. Tres pilares, sin humo.",
+      "practiceAreas": "Qué construimos",
+      "practiceAreasDesc": "Un equipo pequeño que cubre el producto completo.",
+      "practiceItem1": "Plataformas y datos (portales, directorios, reportes)",
+      "practiceItem2": "Agentes y automatización (WhatsApp, Instagram, operación)",
+      "practiceItem3": "Contenido programático y capacitación",
+      "waysOfWorking": "Cómo trabajamos",
+      "waysOfWorkingDesc": "Rápido, con datos reales y con Moon Guides al lado.",
+      "waysItem1": "Primera versión en producción en semanas",
+      "waysItem2": "Mejoras semanales guiadas por datos y uso real",
+      "waysItem3": "Estrategia, diseño y pauta con Moon Guides",
+      "outcomesHome": "Qué entregamos",
+      "outcomesAbout": "Qué entregamos",
+      "outcomesDesc": "Cosas que se usan, no demos.",
+      "outcomesItem1": "Productos en producción con usuarios reales",
+      "outcomesItem2": "Reportes que terminan en una decisión",
+      "outcomesItem3": "Números con fuente, que se pueden auditar",
+      "seeDetails": "Ver más en Nosotros"
     }
   }
 }

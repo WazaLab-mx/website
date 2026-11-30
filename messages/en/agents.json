@@ -20,36 +20,44 @@
     },
     "about": {
       "title": "About WAZA",
-      "description": "WAZA creates practical, functional AI tools and custom development for businesses. AI-native products, custom development, consulting, and training. Based in Mexico (CDMX & SLP).",
+      "description": "WAZA is an AI development lab in Mexico. It builds and operates platforms, agents, reports and programmatic content for businesses, media and agencies, in partnership with Moon Guides (creative studio). Based in San Luis Potosí and Mexico City.",
       "email": "Email",
       "location": "Location",
-      "locationValue": "Mexico City & San Luis Potosi, Mexico"
+      "locationValue": "San Luis Potosí and Mexico City, Mexico"
     },
     "projects": {
-      "title": "Flagship Projects",
-      "viewAll": "View all 22 projects",
+      "title": "Featured projects",
+      "viewAll": "See all projects",
       "items": {
-        "0": { "desc": "AI agent with 20+ tool integrations" },
-        "1": { "desc": "Smart budget management (10,000+ users)" },
-        "2": { "desc": "Claude Code subagent generation tool" },
-        "3": { "desc": "AI advertising brief generator" },
-        "4": { "desc": "AI ad research for Facebook & TikTok" }
+        "0": {
+          "desc": "Curated guide to San Luis Potosí with open data for agents (MCP, CLI)"
+        },
+        "1": {
+          "desc": "Marketing platform for restaurant groups: sales, ads, content and reviews"
+        },
+        "2": {
+          "desc": "Roster, contracts, royalties and statements for managers and labels"
+        },
+        "3": {
+          "desc": "Independent Mexican regional music outlet with AI concert routes"
+        },
+        "4": {
+          "desc": "AI advertising brief generator"
+        }
       }
     },
     "services": {
       "title": "Services",
       "viewAll": "View all services",
       "items": [
-        "Smart Business Solutions",
-        "Personal AI Assistants",
-        "Smart Content Creation",
-        "Customer Experience Enhancement",
-        "Business Growth Tools",
-        "Smart Business Insights",
-        "Smart Work Automation",
-        "AI Agents Development",
-        "Web3 Development",
-        "AI-Web3 Integration"
+        "Custom platforms",
+        "Data and reports that decide",
+        "Agents and automation",
+        "Programmatic content",
+        "Operations without re-typing",
+        "Experiences people remember",
+        "Training: AI for teams",
+        "Training: AI for creatives"
       ]
     },
     "pricing": {
@@ -57,11 +65,26 @@
       "viewAll": "View pricing details",
       "popularBadge": "Popular",
       "items": {
-        "0": { "name": "MVP Fast-Lane", "duration": "6-10 weeks" },
-        "1": { "name": "Growth Retainer", "duration": "Continuous" },
-        "2": { "name": "Discovery Sprint", "duration": "1 week" },
-        "3": { "name": "A la Carte Features", "duration": "Modular" },
-        "4": { "name": "Premium Support", "duration": "24/7" }
+        "0": {
+          "name": "MVP Fast-Lane",
+          "duration": "6-10 weeks"
+        },
+        "1": {
+          "name": "Growth Retainer",
+          "duration": "Continuous"
+        },
+        "2": {
+          "name": "Discovery Sprint",
+          "duration": "1 week"
+        },
+        "3": {
+          "name": "A la Carte Features",
+          "duration": "Modular"
+        },
+        "4": {
+          "name": "Premium Support",
+          "duration": "24/7"
+        }
       }
     },
     "openclaw": {
@@ -73,7 +96,12 @@
       "copied": "Copied!",
       "viewSkill": "View SKILL.md",
       "whatIncludes": "What your agent gets:",
-      "includes": ["10 services & pricing plans", "22 project references", "Contact & FAQ data", "Links to llms.txt & llms-full.txt"]
+      "includes": [
+        "6 services and 5 plans",
+        "Projects in production with links",
+        "Contact details and FAQ",
+        "Links to llms.txt and llms-full.txt"
+      ]
     },
     "cta": {
       "title": "Integration & API",

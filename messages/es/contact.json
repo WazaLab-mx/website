@@ -3,7 +3,7 @@
     "hero": {
       "badge": "Contáctanos",
       "title": "Contáctanos",
-      "description": "¿Listo para transformar tu futuro digital? Estamos aquí para ayudarte a comenzar con tecnologías nativas de IA."
+      "description": "Cuéntanos el problema, no la solución. Proponemos, construimos y lo ponemos a trabajar."
     },
     "info": {
       "email": {
@@ -20,7 +20,7 @@
       "location": {
         "title": "Ubicación",
         "description": "Nuestra sede principal",
-        "address": "Ciudad de México, México"
+        "address": "San Luis Potosí y Ciudad de México, México"
       }
     },
     "form": {
@@ -43,7 +43,7 @@
     },
     "social": {
       "title": "Conéctate con Nosotros",
-      "description": "Síguenos en redes sociales para mantenerte al día con las últimas noticias e ideas sobre IA y Web3."
+      "description": "Síguenos para ver lo que estamos construyendo con IA, datos y Moon Guides."
     }
   }
 }

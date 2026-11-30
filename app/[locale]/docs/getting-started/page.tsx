@@ -27,7 +27,6 @@ export default function GettingStartedDocsPage() {
           <ul>
             <li>{t("quickStart.steps.chooseService.options.aiAgents")}</li>
             <li>{t("quickStart.steps.chooseService.options.businessSolutions")}</li>
-            <li>{t("quickStart.steps.chooseService.options.web3")}</li>
           </ul>
         </li>
         <li>
@@ -56,14 +55,6 @@ export default function GettingStartedDocsPage() {
             className="text-[#7C2D3E] hover:text-[#7C2D3E]/80"
           >
             {t("essentialResources.links.businessSolutions")}
-          </Link>
-        </li>
-        <li>
-          <Link
-            href="/docs/web3"
-            className="text-[#7C2D3E] hover:text-[#7C2D3E]/80"
-          >
-            {t("essentialResources.links.web3")}
           </Link>
         </li>
       </ul>

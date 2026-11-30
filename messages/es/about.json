@@ -1,24 +1,24 @@
 {
   "about": {
     "hero": {
-      "badge": "Nuestra Historia",
+      "badge": "Quiénes somos",
       "title": "Sobre",
       "titleHighlight": "WAZA",
-      "description": "Creamos herramientas de IA prácticas y funcionales para ayudar a",
-      "descriptionHighlight": "emprendedores y negocios",
-      "descriptionEnd": "a ser más productivos y escalar sin fricción.",
-      "cta": "Explorar Nuestra Historia"
+      "description": "Un laboratorio de desarrollo con IA en México. Construimos productos digitales para",
+      "descriptionHighlight": "negocios, medios y agencias",
+      "descriptionEnd": ", y los operamos junto con Moon Guides, nuestro socio creativo.",
+      "cta": "Conocer la historia"
     },
     "origin": {
-      "label": "Génesis",
-      "title": "Nuestra Historia de Origen",
-      "paragraph1": "WAZA nació de una observación simple: la mayoría de las soluciones de IA",
-      "paragraph1Highlight": "no aterrizan en el día a día de los negocios",
-      "paragraph1End": ". Viven en demos y presentaciones, pero no resuelven problemas reales.",
-      "paragraph2": "Somos un equipo que mezcla",
-      "paragraph2Highlight": "ingenio y conocimiento técnico",
-      "paragraph2End": "para crear herramientas que funcionan. Productos listos para usar, desarrollo a medida, y capacitación para que tu equipo domine la IA en lugar de depender de ella.",
-      "imageAlt": "Equipo WAZA colaborando"
+      "label": "Origen",
+      "title": "De dónde venimos",
+      "paragraph1": "WAZA nació de una observación simple: la mayoría de los proyectos de IA",
+      "paragraph1Highlight": "no llegan a producción",
+      "paragraph1End": ". Se quedan en demos, presentaciones y pruebas de concepto que nadie usa.",
+      "paragraph2": "Somos un laboratorio pequeño que mezcla",
+      "paragraph2Highlight": "ingeniería, datos y criterio creativo",
+      "paragraph2End": "para entregar productos que la gente usa todos los días: guías de ciudad, plataformas de marketing para restaurantes, herramientas para la industria musical y medios digitales. Con Moon Guides, un estudio de creativos que resuelve problemas con tecnología, cubrimos del brief a la campaña.",
+      "imageAlt": "Equipo de WAZA trabajando"
     },
     "nameMeaning": {
       "title": "El Significado Detrás de Nuestro Nombre",
@@ -58,9 +58,9 @@
       "belief5": "Somos",
       "belief5Highlight": "artesanos con sentido del humor",
       "belief5End": ". Somos ingenieros que sueñan más allá de las restricciones. Somos artistas que construyen con lógica y código.",
-      "belief6": "Estamos creando",
-      "belief6Highlight": "sistemas de mejora recursiva",
-      "belief6End": "—tecnología que se mejora a sí misma. Estamos desarrollando empresas que trascenderán a los gigantes de hoy. Estamos escribiendo el futuro, una línea de código a la vez.",
+      "belief6": "Estamos construyendo",
+      "belief6Highlight": "herramientas que trabajan solas",
+      "belief6End": "—agentes que atienden, reportes que deciden, videos que se programan. Escribimos el futuro de los negocios que nos rodean, una línea de código a la vez.",
       "closing": "Somos Waza.",
       "closingSubtext": "Y estamos creando un mundo más cool."
     },
@@ -68,17 +68,17 @@
       "label": "Propósito",
       "title": "Misión y Visión",
       "missionTitle": "Nuestra Misión",
-      "missionText": "Transformar el panorama digital creando",
-      "missionHighlight1": "productos nativos de IA",
-      "missionMiddle": "que combinan brillantez tecnológica con creatividad humana, empujando los límites de lo posible mientras mantenemos un espíritu de",
-      "missionHighlight2": "diversión y artesanía",
+      "missionText": "Convertir problemas de negocio en",
+      "missionHighlight1": "productos digitales que funcionan",
+      "missionMiddle": ", usando IA donde aporta y datos reales siempre, con un espíritu de",
+      "missionHighlight2": "oficio y juego",
       "missionEnd": ".",
       "visionTitle": "Nuestra Visión",
-      "visionText": "Construir un mundo donde",
-      "visionHighlight1": "la IA y la inteligencia humana se amplifiquen mutuamente",
-      "visionMiddle": ", creando productos y empresas que superen las trayectorias de crecimiento tradicionales mientras hacen la tecnología más",
-      "visionHighlight2": "intuitiva, efectiva y alineada",
-      "visionEnd": "con los valores humanos."
+      "visionText": "Que cualquier negocio en México pueda tener",
+      "visionHighlight1": "la tecnología que antes solo tenían las grandes empresas",
+      "visionMiddle": ": datos conectados, agentes que trabajan por ti y productos que mejoran",
+      "visionHighlight2": "cada semana",
+      "visionEnd": "."
     },
     "values": {
       "label": "Principios",
@@ -112,11 +112,11 @@
         "descriptionEnd": "en todo lo que hacemos. Cada día, cada proyecto y cada interacción es una oportunidad para hacer pequeños cambios significativos que se acumulan con el tiempo."
       },
       "recursiveImprovement": {
-        "abbr": "RI",
-        "title": "Mejora Recursiva",
+        "abbr": "PR",
+        "title": "En producción, no en demo",
         "description": "Diseñamos sistemas que",
-        "descriptionHighlight": "se fortalecen con el uso",
-        "descriptionEnd": ", evolucionando y adaptándose continuamente en lugar de volverse obsoletos."
+        "descriptionHighlight": "se usan desde la primera semana",
+        "descriptionEnd": ", con datos reales y métricas que se pueden auditar, en lugar de prototipos que se quedan en la presentación."
       },
       "globalPerspective": {
         "abbr": "GP",
@@ -127,32 +127,32 @@
       }
     },
     "approach": {
-      "label": "Metodología",
-      "title": "Nuestro Enfoque",
-      "imageAlt": "Enfoque de WAZA hacia la tecnología",
+      "label": "Cómo trabajamos",
+      "title": "Nuestro enfoque",
+      "imageAlt": "Cómo trabaja WAZA",
       "aiNative": {
-        "title": "Fundamento Nativo de IA",
-        "description": "A diferencia de proveedores que agregan capacidades de IA a enfoques existentes, WAZA construye con",
-        "descriptionHighlight": "inteligencia artificial como elemento fundacional",
-        "descriptionEnd": ", habilitando sistemas que aprenden y se adaptan continuamente basados en las interacciones."
+        "title": "IA donde aporta",
+        "description": "No ponemos IA de adorno. La usamos donde cambia el resultado:",
+        "descriptionHighlight": "explicar datos, atender mensajes, generar contenido",
+        "descriptionEnd": ". Los números los calculan reglas que se pueden auditar."
       },
       "technicalCreative": {
-        "title": "Fusión Técnico-Creativa",
-        "description": "En contraste con la separación típica de la industria entre lo técnico y lo creativo, WAZA",
-        "descriptionHighlight": "integra estas dimensiones desde el inicio",
-        "descriptionEnd": ", creando soluciones que son tanto técnicamente excelentes como emocionalmente atractivas."
+        "title": "Técnica y creatividad juntas",
+        "description": "Trabajamos con Moon Guides, un estudio de creativos que resuelve problemas con tecnología:",
+        "descriptionHighlight": "estrategia, pauta, diseño y producción",
+        "descriptionEnd": "al lado de la ingeniería desde el primer día."
       },
       "selfRecursive": {
-        "title": "Mejora Auto-Recursiva",
-        "description": "Mientras las soluciones convencionales requieren mantenimiento continuo y eventual reemplazo, WAZA crea",
-        "descriptionHighlight": "sistemas diseñados para mejorarse a sí mismos",
-        "descriptionEnd": ", entregando valor creciente con el tiempo en lugar de depreciación."
+        "title": "Rápido y en producción",
+        "description": "Entregamos en semanas, no en trimestres:",
+        "descriptionHighlight": "una plataforma en producción en dos semanas",
+        "descriptionEnd": ", y mejoras cada semana a partir de lo que dicen los datos y la gente que la usa."
       },
       "ecosystem": {
-        "title": "Pensamiento de Ecosistema",
-        "description": "En lugar de construir productos o funcionalidades aisladas, WAZA desarrolla",
-        "descriptionHighlight": "ecosistemas digitales cohesivos",
-        "descriptionEnd": "—soluciones diseñadas como plataformas en lugar de productos fijos, con componentes que interactúan para crear capacidades emergentes."
+        "title": "Datos conectados",
+        "description": "Ventas, redes, reseñas, mensajes y operación",
+        "descriptionHighlight": "en un solo lugar",
+        "descriptionEnd": ", para que cada decisión tenga su fuente y cada reporte termine en una acción."
       }
     },
     "operatingModel": {

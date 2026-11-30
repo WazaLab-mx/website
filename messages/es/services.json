@@ -1,195 +1,134 @@
 {
   "services": {
     "banner": {
-      "text": "Hemos actualizado nuestro modelo operativo para alinear mejor los resultados con la entrega. Conoce cómo trabajamos en",
-      "link": "Acerca de → Modelo Operativo"
+      "text": "Trabajamos con Moon Guides, estudio creativo, en cada proyecto. Conoce cómo en",
+      "link": "Nosotros → Cómo trabajamos"
     },
     "hero": {
-      "badge": "Tecnología AI-Nativa",
-      "title": "Nuestros Servicios",
-      "description": "Descubre cómo la tecnología AI-nativa de WAZA puede transformar tu negocio con nuestra suite integral de servicios.",
-      "cta": "Comenzar"
+      "badge": "Servicios",
+      "title": "Qué construimos",
+      "description": "Plataformas, datos, agentes y contenido para negocios, medios y agencias. Del brief a producción, con Moon Guides como socio creativo.",
+      "cta": "Hablemos"
     },
     "grid": {
-      "title": "Cómo Podemos Ayudar a Tu Negocio",
-      "description": "Soluciones inteligentes que aprenden y mejoran con el tiempo, haciendo tu negocio más eficiente y exitoso cada día.",
-      "learnMore": "Saber Más",
-      "whatYouGet": "Lo Que Obtienes:",
+      "title": "Seis cosas que hacemos bien",
+      "description": "Cada servicio sale de un producto que ya opera con clientes reales. Pregunta por el caso.",
+      "learnMore": "Ver detalle",
+      "whatYouGet": "Qué incluye:",
       "items": {
         "0": {
-          "title": "Soluciones Empresariales Inteligentes",
-          "description": "Creamos sistemas inteligentes que entienden tu negocio y lo ayudan a funcionar mejor. Como tener un asistente súper inteligente que aprende tus preferencias y mejora cada día.",
+          "title": "Plataformas a medida",
+          "description": "Portales, directorios y herramientas internas con tus datos vivos. Del esquema de base de datos al despliegue, multiidioma y responsivo desde el inicio.",
           "features": {
-            "0": "Sistemas que aprenden las necesidades de tu negocio",
-            "1": "Mejoras automáticas con el tiempo",
-            "2": "Funciones inteligentes fáciles de usar",
-            "3": "Automatización que ahorra tiempo"
+            "0": "Diseño, datos, interfaz y despliegue",
+            "1": "Multiidioma y responsivo desde el día uno",
+            "2": "Integraciones: punto de venta, Meta, WhatsApp, Google",
+            "3": "Capa de datos para agentes IA (MCP, CLI)"
           }
         },
         "1": {
-          "title": "Asistentes Personales de IA",
-          "description": "Imagina tener un asistente inteligente que sabe exactamente cómo te gustan las cosas. Nuestros asistentes de IA aprenden tus preferencias y hacen tu trabajo más fácil y eficiente.",
+          "title": "Datos y reportes que deciden",
+          "description": "Reportes semanales y mensuales que cruzan ventas, pauta, contenido y reseñas, y terminan en una recomendación concreta.",
           "features": {
-            "0": "Ayuda personalizada para tus necesidades",
-            "1": "Gestión inteligente de tareas",
-            "2": "Sugerencias y recordatorios útiles",
-            "3": "Comunicación y soporte fácil"
+            "0": "Ventas del punto de venta × contenido y pauta",
+            "1": "Qué escalar, corregir o apagar",
+            "2": "Reseñas por sucursal explicadas con IA",
+            "3": "Portales por marca y por cliente"
           }
         },
         "2": {
-          "title": "Creación de Contenido Inteligente",
-          "description": "Deja que la IA te ayude a crear contenido increíble para tu negocio. Desde publicaciones en redes sociales hasta materiales de marketing, nuestras herramientas aprenden tu estilo y te ayudan a crear contenido que conecta con tu audiencia.",
+          "title": "Agentes y automatización",
+          "description": "Bots de WhatsApp e Instagram que atienden, califican leads y avisan al equipo. Agentes conectados a tus sistemas, no chatbots genéricos.",
           "features": {
-            "0": "Contenido que coincide con tu marca",
-            "1": "Ideas adaptadas a tu audiencia",
-            "2": "Herramientas de contenido que ahorran tiempo",
-            "3": "Herramientas de creación fáciles de usar"
+            "0": "Bandeja única WhatsApp + Instagram",
+            "1": "Calificación de leads con IA",
+            "2": "Avisos y seguimiento automáticos",
+            "3": "Agentes con acceso a tus datos"
           }
         },
         "3": {
-          "title": "Mejora de Experiencia del Cliente",
-          "description": "Haz más felices a tus clientes con experiencias personalizadas. Nuestras herramientas aprenden lo que les gusta a tus clientes y te ayudan a brindar un mejor servicio que los hace volver.",
+          "title": "Contenido programático",
+          "description": "Videos, reportes y piezas que se generan con código y datos. Promos, explicadores y avatares en días, con versiones por idioma y formato.",
           "features": {
-            "0": "Servicio al cliente personalizado",
-            "1": "Insights inteligentes del cliente",
-            "2": "Mejor satisfacción del cliente",
-            "3": "Herramientas de cliente fáciles de usar"
+            "0": "Videos renderizados desde código",
+            "1": "Voz y música generadas con IA",
+            "2": "Versiones por idioma y formato",
+            "3": "Avatares y redes sociales automatizadas"
           }
         },
         "4": {
-          "title": "Herramientas de Crecimiento Empresarial",
-          "description": "Herramientas que ayudan a tu negocio a crecer de forma más inteligente y fuerte. Nuestros sistemas aprenden de tus operaciones y te ayudan a tomar mejores decisiones para el éxito continuo.",
+          "title": "Operación sin recaptura",
+          "description": "Pedidos capturados con la cámara del celular, rutas de venta armadas por el mapa, estados de cuenta convertidos a Excel. Menos captura manual, menos errores.",
           "features": {
-            "0": "Insights empresariales inteligentes",
-            "1": "Recomendaciones de crecimiento",
-            "2": "Seguimiento de rendimiento",
-            "3": "Reportes fáciles de entender"
+            "0": "OCR de documentos, tickets y pedidos",
+            "1": "Rutas y visitas optimizadas",
+            "2": "Integración con ERP y hojas de cálculo",
+            "3": "Alertas y confirmaciones por WhatsApp"
           }
         },
         "5": {
-          "title": "Insights Empresariales Inteligentes",
-          "description": "Obtén insights útiles sobre el futuro de tu negocio. Nuestras herramientas analizan los datos de tu negocio y te ayudan a tomar decisiones inteligentes mostrándote lo que podría pasar después.",
+          "title": "Experiencias que se recuerdan",
+          "description": "Sitios que se caminan, oficinas que son un videojuego, juegos con premios reales y medios con editorial propia. Para cuando la marca necesita destacar.",
           "features": {
-            "0": "Predicciones de tendencias futuras",
-            "1": "Actualizaciones de negocio en tiempo real",
-            "2": "Recomendaciones inteligentes",
-            "3": "Reportes fáciles de leer"
-          }
-        },
-        "6": {
-          "title": "Automatización Inteligente del Trabajo",
-          "description": "Deja que la IA maneje tus tareas rutinarias mientras te enfocas en hacer crecer tu negocio. Nuestras herramientas de automatización aprenden tus procesos y hacen tu trabajo más fácil y eficiente.",
-          "features": {
-            "0": "Automatización que ahorra tiempo",
-            "1": "Gestión inteligente de tareas",
-            "2": "Manejo fácil de procesos",
-            "3": "Actualizaciones de progreso útiles"
-          }
-        },
-        "7": {
-          "title": "Desarrollo de Agentes de IA",
-          "description": "Agentes de IA personalizados adaptados a las necesidades específicas de tu negocio. Desarrollamos agentes inteligentes que aprenden, se adaptan y mejoran tus operaciones a través de interacción y mejora continua.",
-          "features": {
-            "0": "Agentes de IA a medida",
-            "1": "Sistemas de aprendizaje adaptativo",
-            "2": "Integración con herramientas existentes",
-            "3": "Optimización continua"
-          }
-        },
-        "8": {
-          "title": "Capacitación en Desarrollo Web3",
-          "description": "Desarrollo experto de blockchain, programación de contratos inteligentes y servicios de auditoría de seguridad integral. Construyendo soluciones descentralizadas seguras y escalables.",
-          "features": {
-            "0": "Soluciones blockchain personalizadas",
-            "1": "Desarrollo de contratos inteligentes",
-            "2": "Auditoría de seguridad",
-            "3": "Arquitectura y diseño de DApps"
-          }
-        },
-        "9": {
-          "title": "Capacitación en Integración AI-Web3",
-          "description": "Combina el poder de la IA con la tecnología blockchain. Desarrollamos sistemas descentralizados inteligentes que aprovechan el aprendizaje automático y los contratos inteligentes para soluciones innovadoras.",
-          "features": {
-            "0": "Contratos inteligentes potenciados por IA",
-            "1": "Sistemas de IA descentralizados",
-            "2": "Integración de modelos ML",
-            "3": "Oráculos inteligentes"
+            "0": "Experiencias 3D en el navegador",
+            "1": "Juegos y mecánicas con premios",
+            "2": "Medios digitales con editorial propia",
+            "3": "Dirección creativa con Moon Guides"
           }
         }
       }
     },
     "training": {
-      "badge": "Desarrollo Profesional",
-      "title": "Programas de Capacitación en IA y Web3",
-      "description": "Empodera a tu equipo con habilidades de vanguardia en tecnologías de IA y Web3 a través de nuestros programas de capacitación integral.",
-      "learnMore": "Saber Más",
+      "badge": "Capacitación",
+      "title": "Talleres prácticos de IA",
+      "description": "Para equipos que quieren usar IA en su trabajo real, con sus propios datos y herramientas. Sin teoría de relleno.",
+      "learnMore": "Ver programa",
       "items": {
         "0": {
-          "title": "Fundamentos de IA",
-          "description": "Domina los fundamentos de la inteligencia artificial, el aprendizaje automático y el aprendizaje profundo. Perfecto para equipos que inician su camino en IA.",
+          "title": "IA para equipos de negocio",
+          "description": "Cómo usar modelos de lenguaje, agentes y automatizaciones en ventas, operación y marketing. Cada participante sale con un flujo funcionando sobre sus datos.",
           "features": {
-            "0": "Fundamentos de Machine Learning",
-            "1": "Redes Neuronales",
-            "2": "Desarrollo de Modelos de IA",
-            "3": "Aplicaciones Prácticas"
+            "0": "Prompts y agentes para tareas reales",
+            "1": "Automatizaciones con WhatsApp y hojas de cálculo",
+            "2": "Datos: qué medir y cómo leerlo",
+            "3": "Criterios para elegir herramientas"
           }
         },
         "1": {
-          "title": "Capacitación en Desarrollo Web3",
-          "description": "Desarrollo experto de blockchain, programación de contratos inteligentes y servicios de auditoría de seguridad integral. Construyendo soluciones descentralizadas seguras y escalables.",
+          "title": "IA para creativos",
+          "description": "Imagen, video, voz y copy con IA en un flujo de producción real. Lo que usamos nosotros para promos, avatares y campañas.",
           "features": {
-            "0": "Soluciones blockchain personalizadas",
-            "1": "Desarrollo de contratos inteligentes",
-            "2": "Auditoría de seguridad",
-            "3": "Arquitectura y diseño de DApps"
-          }
-        },
-        "2": {
-          "title": "Capacitación en Integración AI-Web3",
-          "description": "Combina el poder de la IA con la tecnología blockchain. Desarrollamos sistemas descentralizados inteligentes que aprovechan el aprendizaje automático y los contratos inteligentes para soluciones innovadoras.",
-          "whatYouGet": "Lo Que Obtienes:",
-          "features": {
-            "0": "Contratos inteligentes potenciados por IA",
-            "1": "Sistemas de IA descentralizados",
-            "2": "Integración de modelos ML",
-            "3": "Oráculos inteligentes"
-          }
-        },
-        "3": {
-          "title": "IA para Creativos",
-          "description": "Domina herramientas de IA de vanguardia para trabajo creativo. Aprende a aprovechar Midjourney, ChatGPT, Eleven Labs y más para mejorar tu flujo de trabajo creativo y producir contenido innovador.",
-          "features": {
-            "0": "Midjourney y Runway Avanzado",
-            "1": "ChatGPT para Escritura Creativa",
-            "2": "IA de Voz con Eleven Labs",
-            "3": "Entrenamiento de Modelos Locales"
+            "0": "Imagen y video generativo",
+            "1": "Voz y música con IA",
+            "2": "Video programático desde código",
+            "3": "Flujo de producción y control de calidad"
           }
         }
       }
     },
     "whyChoose": {
-      "title": "Por Qué Elegir WAZA",
-      "description": "Nuestro enfoque único nos distingue en el panorama de la tecnología de IA.",
+      "title": "Por qué WAZA",
+      "description": "Tres cosas que puedes comprobar antes de contratarnos.",
       "items": {
         "0": {
-          "title": "Fundamento AI-Nativo",
-          "description": "A diferencia de proveedores que añaden capacidades de IA a enfoques existentes, nosotros construimos con inteligencia artificial como elemento fundamental."
+          "title": "En producción, no en demo",
+          "description": "Todo lo que mostramos existe y funciona: plataformas con clientes y usuarios reales, no prototipos."
         },
         "1": {
-          "title": "Fusión Técnico-Creativa",
-          "description": "Integramos las dimensiones técnica y creativa desde el inicio, creando soluciones que son tanto técnicamente excelentes como emocionalmente atractivas."
+          "title": "Técnica y creatividad juntas",
+          "description": "Con Moon Guides cubrimos estrategia, diseño, pauta y producción al lado de la ingeniería."
         },
         "2": {
-          "title": "Mejora Auto-Recursiva",
-          "description": "Nuestros sistemas están diseñados para mejorarse a sí mismos, entregando valor creciente con el tiempo en lugar de depreciación."
+          "title": "Números que se pueden auditar",
+          "description": "La IA explica; los cálculos los hacen reglas visibles, con su fuente. Nada de cajas negras."
         }
       }
     },
     "contact": {
-      "title": "Contáctanos",
-      "description": "¿Listo para transformar tu negocio con tecnología AI-nativa? Contáctanos hoy para discutir tu proyecto y descubrir cómo WAZA puede ayudarte a crecer más fuerte con el uso.",
+      "title": "Hablemos",
+      "description": "Escríbenos con el problema, no con la solución. Respondemos en menos de un día hábil.",
       "email": "info@wazalab.mx",
-      "location": "CDMX y SLP, México",
+      "location": "San Luis Potosí y CDMX, México",
       "form": {
         "name": "Nombre",
         "namePlaceholder": "Tu nombre",
@@ -200,13 +139,13 @@
         "service": "Servicio de Interés",
         "servicePlaceholder": "Selecciona un servicio",
         "serviceOptions": {
-          "0": "Desarrollo AI-Nativo",
-          "1": "Agentes de IA Personalizados",
-          "2": "Soluciones de IA Generativa",
-          "3": "Diseño de Experiencia Digital",
-          "4": "Sistemas Auto-Recursivos",
-          "5": "Analítica Predictiva",
-          "6": "Automatización Potenciada por IA"
+          "0": "Plataforma a medida",
+          "1": "Datos y reportes",
+          "2": "Agentes y automatización",
+          "3": "Contenido programático",
+          "4": "Operación sin recaptura",
+          "5": "Experiencia digital",
+          "6": "Capacitación"
         },
         "message": "Mensaje",
         "messagePlaceholder": "Cuéntanos sobre tu proyecto",
@@ -214,9 +153,9 @@
       }
     },
     "cta": {
-      "title": "¿Listo Para Transformar Tu Negocio?",
-      "description": "Contáctanos hoy para discutir cómo la tecnología AI-nativa de WAZA puede ayudar a tu organización a crecer más fuerte con el uso.",
-      "button": "Comenzar"
+      "title": "¿Tienes un problema que resolver?",
+      "description": "Cuéntanoslo. Proponemos la solución, la construimos y la ponemos a trabajar.",
+      "button": "Hablemos"
     },
     "footer": {
       "builtBy": "Creado por",
@@ -225,102 +164,46 @@
     "popups": {
       "close": "Cerrar",
       "aiFundamentals": {
-        "title": "Capacitación en Fundamentos de IA",
-        "courseDetails": "Detalles del Curso:",
-        "programTitle": "Curso Integral de Fundamentos de IA",
-        "programDescription": "Un programa estructurado diseñado para construir una base sólida en IA y aprendizaje automático. Perfecto para equipos técnicos y emprendedores que buscan entender e implementar soluciones de IA.",
-        "programNote": "El curso combina conocimiento teórico con práctica hands-on, asegurando que los participantes puedan aplicar lo aprendido a escenarios del mundo real inmediatamente.",
-        "modulesTitle": "Módulos del Curso:",
+        "title": "IA para equipos de negocio",
+        "courseDetails": "Detalles del taller:",
+        "programTitle": "Taller práctico de IA para equipos",
+        "programDescription": "Un programa corto para equipos de ventas, operación y marketing que quieren usar IA en su trabajo diario. Trabajamos con tus datos y tus herramientas reales.",
+        "programNote": "Cada sesión termina con algo funcionando: un prompt, una automatización o un reporte que el equipo sigue usando al día siguiente.",
+        "modulesTitle": "Sesiones:",
         "modules": {
-          "0": "Introducción a Algoritmos de Machine Learning",
-          "1": "Deep Learning y Redes Neuronales",
-          "2": "Entrenamiento y Evaluación de Modelos",
-          "3": "Implementación de Proyectos de IA",
-          "4": "Mejores Prácticas y Ética en IA"
+          "0": "Modelos de lenguaje: qué hacen bien y qué no",
+          "1": "Prompts y agentes para tareas reales",
+          "2": "Automatizaciones con WhatsApp y hojas de cálculo",
+          "3": "Datos: qué medir y cómo leerlo",
+          "4": "Cómo elegir herramientas sin casarte con ninguna"
         },
         "duration": "Duración:",
-        "durationValue": "8 semanas (4 horas/semana)",
+        "durationValue": "4 semanas (2 horas por semana)",
         "format": "Formato:",
-        "formatValue": "Sesiones en vivo online + Talleres prácticos",
-        "prerequisites": "Requisitos previos:",
-        "prerequisitesValue": "Conocimientos básicos de programación"
-      },
-      "web3Dev": {
-        "title": "Capacitación en Desarrollo Web3",
-        "courseDetails": "Detalles del Curso:",
-        "programTitle": "Programa Profesional de Desarrollo Web3",
-        "programDescription": "Un curso intensivo que cubre tecnología blockchain, desarrollo de contratos inteligentes y arquitectura de aplicaciones descentralizadas. Diseñado para desarrolladores y equipos técnicos que ingresan al espacio Web3.",
-        "programNote": "Los participantes construirán aplicaciones descentralizadas y contratos inteligentes reales, ganando experiencia práctica con tecnologías Web3 actuales y mejores prácticas.",
-        "modulesTitle": "Módulos del Curso:",
-        "modules": {
-          "0": "Fundamentos de Tecnología Blockchain",
-          "1": "Desarrollo de Contratos Inteligentes con Solidity",
-          "2": "Arquitectura y Desarrollo de DApps",
-          "3": "Integración de Web3.js y Ethers.js",
-          "4": "Mejores Prácticas de Seguridad"
-        },
-        "duration": "Duración:",
-        "durationValue": "10 semanas (6 horas/semana)",
-        "format": "Formato:",
-        "formatValue": "Sesiones en vivo online + Aprendizaje basado en proyectos",
-        "prerequisites": "Requisitos previos:",
-        "prerequisitesValue": "Experiencia en programación JavaScript"
-      },
-      "aiWeb3Integration": {
-        "title": "Capacitación en Integración AI-Web3",
-        "courseDetails": "Detalles del Curso:",
-        "programTitle": "Curso Avanzado de Integración",
-        "programDescription": "Un programa de vanguardia que enseña la integración de tecnologías de IA y blockchain. Aprende a construir sistemas descentralizados inteligentes que combinan el poder de la IA con la seguridad y transparencia de blockchain.",
-        "programNote": "Este curso avanzado cubre las últimas técnicas para crear contratos inteligentes potenciados por IA, modelos de IA descentralizados y sistemas de aprendizaje automático basados en blockchain.",
-        "modulesTitle": "Módulos del Curso:",
-        "modules": {
-          "0": "Modelos de IA en Entornos Blockchain",
-          "1": "Entrenamiento e Inferencia de IA Descentralizada",
-          "2": "Desarrollo e Integración de Oráculos Inteligentes",
-          "3": "IA con Preservación de Privacidad en Blockchain",
-          "4": "Patrones Avanzados de Arquitectura de Sistemas"
-        },
-        "duration": "Duración:",
-        "durationValue": "12 semanas (8 horas/semana)",
-        "format": "Formato:",
-        "formatValue": "Sesiones en vivo online + Proyectos avanzados",
-        "prerequisites": "Requisitos previos:",
-        "prerequisitesValue": "Cursos de Fundamentos de IA y Desarrollo Web3 o experiencia equivalente"
+        "formatValue": "Sesiones en vivo + ejercicios con tus propios datos",
+        "prerequisites": "Requisitos:",
+        "prerequisitesValue": "Ninguno. Traer un problema real del trabajo."
       },
       "aiCreatives": {
-        "title": "Capacitación en IA para Creativos",
-        "courseDetails": "Detalles del Curso:",
-        "programTitle": "Programa de Dominio de Herramientas Creativas de IA",
-        "programDescription": "Un curso inmersivo diseñado para profesionales creativos en entretenimiento y publicidad. Aprende a aprovechar herramientas de IA para mejorar tu flujo de trabajo creativo y producir contenido de vanguardia.",
-        "programNote": "Desde generación de imágenes hasta síntesis de voz, domina las herramientas que están revolucionando las industrias creativas. Aprende a personalizar y combinar diferentes modelos de IA para lograr resultados únicos.",
-        "modulesTitle": "Módulos del Curso:",
+        "title": "IA para creativos",
+        "courseDetails": "Detalles del taller:",
+        "programTitle": "Producción creativa con IA",
+        "programDescription": "Imagen, video, voz y copy con IA integrados en un flujo de producción real: el mismo que usamos para promos, avatares y campañas con Moon Guides.",
+        "programNote": "Flexible: de un taller de 4 horas a un programa de 40 horas con proyecto final.",
+        "modulesTitle": "Módulos:",
         "modules": {
-          "0": "Técnicas Avanzadas de Midjourney y Runway",
-          "1": "ChatGPT para Escritura Creativa y Conceptos",
-          "2": "IA de Voz con Eleven Labs",
-          "3": "Entrenamiento y Personalización de Modelos Locales",
-          "4": "Integración de Flujo de Trabajo Creativo"
+          "0": "Imagen generativa y dirección de arte",
+          "1": "Video generativo y video programático",
+          "2": "Voz y música con IA",
+          "3": "Copy, guion y storyboard asistidos",
+          "4": "Control de calidad y derechos"
         },
         "duration": "Duración:",
-        "durationValue": "Flexible (4-40 horas)",
+        "durationValue": "Flexible, de 4 a 40 horas",
         "format": "Formato:",
-        "formatValue": "Sesiones en vivo online + Talleres prácticos",
-        "prerequisites": "Requisitos previos:",
-        "prerequisitesValue": "Conocimientos básicos de software creativo"
-      },
-      "aiNative": {
-        "title": "Soluciones Empresariales Inteligentes",
-        "howItWorks": "Cómo Funciona:",
-        "exampleTitle": "Ejemplo: Un Asistente Inteligente para Restaurante",
-        "exampleDescription": "Imagina un sistema que ayuda a un restaurante a funcionar sin problemas. Aprende cuáles son las horas pico, cuánta comida pedir y cuántos empleados se necesitan cada día. ¡Como un gerente útil que mejora en su trabajo con el tiempo!",
-        "exampleNote": "El sistema nota patrones - como que recibes más clientes en días lluviosos cuando la gente no quiere cocinar, o cómo ciertos platos son más populares en diferentes temporadas. Usa esta información para ayudarte a prepararte mejor.",
-        "benefitsTitle": "Beneficios Que Verás:",
-        "benefits": {
-          "0": "Menos desperdicio de comida porque sabrás exactamente qué pedir",
-          "1": "Clientes felices porque siempre estás preparado",
-          "2": "Costos más bajos a través de mejor programación de personal",
-          "3": "Más tiempo para enfocarte en hacer crecer tu negocio"
-        }
+        "formatValue": "Sesiones en vivo + talleres prácticos",
+        "prerequisites": "Requisitos:",
+        "prerequisitesValue": "Experiencia en diseño, video o contenido"
       }
     }
   }

@@ -3,89 +3,86 @@
     "hero": {
       "skipLink": "Zum Hauptinhalt springen",
       "ariaLabel": "Hero-Bereich - WAZA",
-      "title": "Praktische KI für Unternehmen, die nie stillstehen.",
+      "title": "Angewandte KI. Echte Produkte. In Produktion.",
       "scroll": "Scrollen"
     },
     "pillars": {
       "eyebrow": "Was wir tun",
-      "title": "Tools, die funktionieren. Teams, die liefern.",
+      "title": "Plattformen, Agenten und Content. Gebaut für den Betrieb.",
       "items": {
         "0": {
-          "title": "Produkte in Produktion",
-          "description": "KI, die Ergebnisse liefert, keine Demos."
+          "title": "Maßgeschneiderte Plattformen",
+          "description": "Portale, Verzeichnisse und interne Tools auf Live-Daten: Verkäufe, Social Media, Bewertungen, Betrieb."
         },
         "1": {
-          "title": "Maßgeschneiderte Entwicklung",
-          "description": "Gibt es nicht? Wir bauen es. Gibt es? Wir passen es an."
+          "title": "Agenten und Automatisierung",
+          "description": "WhatsApp- und Instagram-Bots, die antworten und Leads qualifizieren. Abläufe, die einmal erfassen statt viermal."
         },
         "2": {
-          "title": "Praktische Schulung",
-          "description": "Dein Team beherrscht die Tools, nicht umgekehrt."
+          "title": "Programmatischer Content",
+          "description": "Videos, Reports und Kampagnen aus Code und Daten, nicht von Hand."
         }
       }
     },
     "impact": {
-      "eyebrow": "Warum Teams uns wählen",
-      "title": "Echte KI. Echte Ergebnisse.",
+      "eyebrow": "Wie wir arbeiten",
+      "title": "Schnell, mit echten Daten und einem Kreativpartner.",
       "items": {
         "0": {
-          "value": "End-to-end",
-          "label": "Vom Konzept zur Produktion"
+          "value": "2 Wochen",
+          "label": "Vom Briefing zur Plattform in Produktion"
         },
         "1": {
-          "value": "< 30T",
-          "label": "Von Kickoff bis Deploy"
+          "value": "×30",
+          "label": "Community in unter einem Jahr vervielfacht"
         },
         "2": {
-          "value": "100%",
-          "label": "Fokus auf praktische KI"
+          "value": "Moon Guides",
+          "label": "Kreativ- und Medienpartner in jedem Projekt"
         }
       }
     },
     "work": {
-      "eyebrow": "Ausgewählte Arbeiten",
-      "title": "Gebaut, um zu skalieren.",
+      "eyebrow": "Projekte in Produktion",
+      "title": "Was bereits läuft.",
       "viewAll": "Alle Projekte",
       "items": {
         "0": {
-          "description": "Der kuratierte Guide für San Luis Potosí: Verzeichnis, Kalender und Community."
+          "description": "Der kuratierte Guide für San Luis Potosí: Verzeichnis, Kalender und offene Daten für KI-Agenten."
         },
         "1": {
           "description": "Unabhängiges Medium für zeitgenössische mexikanische Regionalmusik."
         },
         "2": {
-          "description": "Roster, Termine, Verträge und Zahlungen für Musikmanager."
+          "description": "Roster, Termine, Verträge und Zahlungen für Musikmanager und Labels."
+        },
+        "3": {
+          "description": "Marketing-Plattform für Restaurantgruppen: Verkäufe, Anzeigen, Content und Bewertungen in einem Portal."
         }
       }
     },
     "services": {
-      "eyebrow": "Wie wir arbeiten",
-      "title": "Drei Wege zur Zusammenarbeit.",
+      "eyebrow": "Drei Wege der Zusammenarbeit",
+      "title": "Bauen, betreiben, schulen.",
       "items": {
         "0": {
           "title": "Bauen",
-          "description": "Maßgeschneiderte KI-Produkte und Tools, end-to-end für dein Unternehmen entwickelt und ausgeliefert."
+          "description": "Wir entwerfen und entwickeln das ganze Produkt: Daten, KI, Oberfläche und Deployment."
         },
         "1": {
-          "title": "Schulen",
-          "description": "Praktische Workshops, damit dein Team die Tools beherrscht und weiter liefert."
+          "title": "Betreiben",
+          "description": "Wir halten es mit Reports, Automatisierungen und wöchentlichen Verbesserungen am Leben, gemeinsam mit Moon Guides."
         },
         "2": {
-          "title": "Partnern",
-          "description": "Laufende Zusammenarbeit, um zu skalieren, was funktioniert, und zu starten, was als Nächstes kommt."
+          "title": "Schulen",
+          "description": "Praxis-Workshops, damit Ihr Team KI in der echten Arbeit nutzt, mit eigenen Daten."
         }
       }
     },
-    "tool": {
-      "eyebrow": "Kostenloses Tool",
-      "title": "Ist dein Unternehmen bereit für KI?",
-      "description": "Ein Rechner mit 10 Fragen. Personalisierter ROI-Bericht in unter 2 Minuten.",
-      "button": "Rechner ausprobieren"
-    },
     "cta": {
-      "title": "Lass uns etwas bauen.",
-      "description": "Sag uns, was du brauchst. Wir zeigen dir, was möglich ist.",
-      "button": "Projekt starten"
+      "title": "Erzählen Sie uns das Problem.",
+      "description": "Wir schlagen die Lösung vor, bauen sie und bringen sie zum Laufen.",
+      "button": "Sprechen wir"
     }
   }
 }

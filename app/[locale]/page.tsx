@@ -40,6 +40,14 @@ const projects = [
     tagKey: "2",
     stack: ["React", "Node.js", "Railway", "Tailwind"],
   },
+  {
+    title: "Moon Control",
+    video: "/video/mooncontrol-promo.mp4",
+    poster: "/video/mooncontrol-promo.jpg",
+    link: "/contact",
+    tagKey: "3",
+    stack: ["Next.js", "FastAPI", "Supabase", "Meta API"],
+  },
 ] as const;
 
 export default function Home() {
@@ -281,36 +289,6 @@ export default function Home() {
                   </div>
                 </div>
               ))}
-            </div>
-          </div>
-        </section>
-
-        {/* CALCULATOR TEASER */}
-        <section className="w-full py-20 md:py-28 bg-white dark:bg-gray-950 border-t border-gray-200 dark:border-gray-800">
-          <div className="container max-w-5xl px-6 mx-auto">
-            <div className="smooth-reveal flex flex-col md:flex-row md:items-end md:justify-between gap-8 md:gap-12">
-              <div className="max-w-2xl">
-                <span className="text-xs uppercase tracking-[0.3em] text-gray-500 dark:text-gray-400 font-medium">
-                  {t("tool.eyebrow")}
-                </span>
-                <h2 className="mt-4 text-3xl md:text-4xl lg:text-5xl font-black tracking-tight text-black dark:text-white leading-[1.1]">
-                  {t("tool.title")}
-                </h2>
-                <p className="mt-4 text-gray-600 dark:text-gray-400 leading-relaxed max-w-lg">
-                  {t("tool.description")}
-                </p>
-              </div>
-              <Button
-                asChild
-                size="lg"
-                variant="outline"
-                className="border-black dark:border-white text-black dark:text-white hover:bg-black hover:text-white dark:hover:bg-white dark:hover:text-black px-8 py-6 text-base rounded-lg transition-all duration-300 self-start md:self-end shrink-0"
-              >
-                <Link href="/calculator" className="inline-flex items-center gap-2">
-                  <span>{t("tool.button")}</span>
-                  <ArrowUpRight className="h-4 w-4" />
-                </Link>
-              </Button>
             </div>
           </div>
         </section>

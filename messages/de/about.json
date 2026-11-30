@@ -1,24 +1,24 @@
 {
   "about": {
     "hero": {
-      "badge": "Unsere Geschichte",
+      "badge": "Wer wir sind",
       "title": "Über",
       "titleHighlight": "WAZA",
-      "description": "Wir entwickeln praktische, funktionale KI-Tools, um",
-      "descriptionHighlight": "Unternehmern und Unternehmen",
-      "descriptionEnd": "zu helfen, produktiver zu sein und reibungslos zu skalieren.",
-      "cta": "Unsere Geschichte entdecken"
+      "description": "Ein KI-Entwicklungslabor in Mexiko. Wir bauen digitale Produkte für",
+      "descriptionHighlight": "Unternehmen, Medien und Agenturen",
+      "descriptionEnd": " und betreiben sie gemeinsam mit Moon Guides, unserem Kreativpartner.",
+      "cta": "Die Geschichte lesen"
     },
     "origin": {
-      "label": "Genesis",
-      "title": "Unsere Entstehungsgeschichte",
-      "paragraph1": "WAZA entstand aus einer einfachen Beobachtung: Die meisten KI-Lösungen",
-      "paragraph1Highlight": "kommen im Geschäftsalltag nicht an",
-      "paragraph1End": ". Sie existieren in Demos und Präsentationen, lösen aber keine echten Probleme.",
-      "paragraph2": "Wir sind ein Team, das",
-      "paragraph2Highlight": "Einfallsreichtum und technisches Wissen",
-      "paragraph2End": "vereint, um Werkzeuge zu schaffen, die funktionieren. Einsatzbereite Produkte, maßgeschneiderte Entwicklung und Schulungen, damit Ihr Team KI beherrscht, anstatt von ihr abhängig zu sein.",
-      "imageAlt": "WAZA-Team bei der Zusammenarbeit"
+      "label": "Ursprung",
+      "title": "Woher wir kommen",
+      "paragraph1": "WAZA entstand aus einer einfachen Beobachtung: Die meisten KI-Projekte",
+      "paragraph1Highlight": "erreichen nie die Produktion",
+      "paragraph1End": ". Sie bleiben in Demos, Präsentationen und Proofs of Concept stecken, die niemand nutzt.",
+      "paragraph2": "Wir sind ein kleines Labor, das",
+      "paragraph2Highlight": "Engineering, Daten und kreatives Urteilsvermögen",
+      "paragraph2End": "verbindet, um Produkte zu liefern, die Menschen täglich nutzen: Stadtführer, Marketing-Plattformen für Restaurants, Tools für die Musikbranche und digitale Medien. Mit Moon Guides, einem Studio von Kreativen, die Probleme mit Technologie lösen, decken wir den Weg vom Briefing bis zur Kampagne ab.",
+      "imageAlt": "Das WAZA-Team bei der Arbeit"
     },
     "nameMeaning": {
       "title": "Die Bedeutung hinter unserem Namen",
@@ -58,9 +58,9 @@
       "belief5": "Wir sind",
       "belief5Highlight": "Handwerker mit Sinn für Humor",
       "belief5End": ". Wir sind Ingenieure, die über Grenzen hinaus träumen. Wir sind Künstler, die mit Logik und Code bauen.",
-      "belief6": "Wir erschaffen",
-      "belief6Highlight": "rekursiv sich verbessernde Systeme",
-      "belief6End": "—Technologie, die sich selbst verbessert. Wir entwickeln Unternehmen, die die heutigen Giganten übertreffen werden. Wir schreiben die Zukunft, eine Zeile Code nach der anderen.",
+      "belief6": "Wir bauen",
+      "belief6Highlight": "Werkzeuge, die von allein arbeiten",
+      "belief6End": " – Agenten, die antworten, Reports, die entscheiden, Videos, die programmiert werden. Wir schreiben die Zukunft der Unternehmen um uns herum, eine Codezeile nach der anderen.",
       "closing": "Wir sind Waza.",
       "closingSubtext": "Und wir erschaffen eine coolere Welt."
     },
@@ -68,11 +68,11 @@
       "label": "Bestimmung",
       "title": "Mission und Vision",
       "missionTitle": "Unsere Mission",
-      "missionText": "Die digitale Landschaft zu transformieren, indem wir",
-      "missionHighlight1": "KI-native Produkte",
-      "missionMiddle": "schaffen, die technologische Brillanz nahtlos mit menschlicher Kreativität verbinden, die Grenzen des Möglichen verschieben und dabei einen Geist von",
-      "missionHighlight2": "Spielfreude und Handwerkskunst",
-      "missionEnd": "bewahren.",
+      "missionText": "Geschäftsprobleme in",
+      "missionHighlight1": "funktionierende digitale Produkte",
+      "missionMiddle": "verwandeln, mit KI dort, wo sie hilft, und immer mit echten Daten, im Geist von",
+      "missionHighlight2": "Handwerk und Spiel",
+      "missionEnd": ".",
       "visionTitle": "Unsere Vision",
       "visionText": "Eine Welt zu bauen, in der",
       "visionHighlight1": "KI und menschliche Intelligenz sich gegenseitig verstärken",
@@ -112,11 +112,11 @@
         "descriptionEnd": "in allem, was wir tun. Jeder Tag, jedes Projekt und jede Interaktion ist eine Gelegenheit, kleine, bedeutsame Veränderungen vorzunehmen, die sich im Laufe der Zeit summieren."
       },
       "recursiveImprovement": {
-        "abbr": "RI",
-        "title": "Rekursive Verbesserung",
+        "abbr": "PR",
+        "title": "In Produktion, nicht in der Demo",
         "description": "Wir entwerfen Systeme, die",
-        "descriptionHighlight": "durch Nutzung stärker werden",
-        "descriptionEnd": "und sich kontinuierlich weiterentwickeln und anpassen, anstatt veraltet zu werden."
+        "descriptionHighlight": "ab der ersten Woche genutzt werden",
+        "descriptionEnd": ", mit echten Daten und prüfbaren Kennzahlen statt Prototypen, die in der Präsentation bleiben."
       },
       "globalPerspective": {
         "abbr": "GP",
@@ -127,32 +127,32 @@
       }
     },
     "approach": {
-      "label": "Methodik",
+      "label": "Wie wir arbeiten",
       "title": "Unser Ansatz",
-      "imageAlt": "WAZAs Ansatz für Technologie",
+      "imageAlt": "So arbeitet WAZA",
       "aiNative": {
-        "title": "KI-natives Fundament",
-        "description": "Anders als Anbieter, die KI-Fähigkeiten zu bestehenden Ansätzen hinzufügen, baut WAZA mit",
-        "descriptionHighlight": "künstlicher Intelligenz als fundamentalem Element",
-        "descriptionEnd": "und ermöglicht Systeme, die basierend auf Interaktionen kontinuierlich lernen und sich anpassen."
+        "title": "KI dort, wo sie hilft",
+        "description": "Wir setzen KI nicht zur Dekoration ein. Wir nutzen sie, wo sie das Ergebnis verändert:",
+        "descriptionHighlight": "Daten erklären, Nachrichten beantworten, Content erzeugen",
+        "descriptionEnd": ". Die Zahlen berechnen Regeln, die sich prüfen lassen."
       },
       "technicalCreative": {
-        "title": "Technisch-Kreative Fusion",
-        "description": "Im Gegensatz zur branchenüblichen Trennung von technischen und kreativen Belangen",
-        "descriptionHighlight": "integriert WAZA diese Dimensionen von Anfang an",
-        "descriptionEnd": "und schafft Lösungen, die sowohl technisch exzellent als auch emotional ansprechend sind."
+        "title": "Technik und Kreativität zusammen",
+        "description": "Wir arbeiten mit Moon Guides, einem Studio von Kreativen, die Probleme mit Technologie lösen:",
+        "descriptionHighlight": "Strategie, Paid Media, Design und Produktion",
+        "descriptionEnd": "vom ersten Tag an neben dem Engineering."
       },
       "selfRecursive": {
-        "title": "Selbst-rekursive Verbesserung",
-        "description": "Während konventionelle Lösungen laufende Wartung und irgendwann Ersatz erfordern, schafft WAZA",
-        "descriptionHighlight": "Systeme, die darauf ausgelegt sind, sich selbst zu verbessern",
-        "descriptionEnd": "und liefern im Laufe der Zeit steigenden Wert statt Wertminderung."
+        "title": "Schnell und in Produktion",
+        "description": "Wir liefern in Wochen, nicht in Quartalen:",
+        "descriptionHighlight": "eine Plattform in zwei Wochen in Produktion",
+        "descriptionEnd": ", danach wöchentliche Verbesserungen aus Daten und echter Nutzung."
       },
       "ecosystem": {
-        "title": "Ökosystem-Denken",
-        "description": "Anstatt isolierte Produkte oder Funktionen zu bauen, entwickelt WAZA",
-        "descriptionHighlight": "zusammenhängende digitale Ökosysteme",
-        "descriptionEnd": "—Lösungen, die als Plattformen statt als feste Produkte konzipiert sind, mit Komponenten, die interagieren, um emergente Fähigkeiten zu erzeugen."
+        "title": "Verbundene Daten",
+        "description": "Verkäufe, Social Media, Bewertungen, Nachrichten und Betrieb",
+        "descriptionHighlight": "an einem Ort",
+        "descriptionEnd": ", damit jede Entscheidung eine Quelle hat und jeder Report in einer Handlung endet."
       }
     },
     "operatingModel": {

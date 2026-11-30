@@ -3,7 +3,7 @@
     "main": {
       "hero": {
         "title": "Dokumentation",
-        "description": "Alles, was Sie über WAZAs Dienste, APIs und Integrationen wissen müssen."
+        "description": "So integrieren Sie sich mit dem, was wir bauen: Agenten, Plattformen und API."
       },
       "sections": {
         "aiAgents": {
@@ -14,11 +14,6 @@
         "businessSolutions": {
           "title": "Geschäftslösungen",
           "description": "Entdecken Sie unsere intelligenten Geschäftslösungen und lernen Sie, diese effektiv zu implementieren.",
-          "button": "Dokumentation ansehen"
-        },
-        "web3": {
-          "title": "Web3-Entwicklung",
-          "description": "Umfassende Leitfäden für Blockchain-Integration und Web3-Entwicklung.",
           "button": "Dokumentation ansehen"
         }
       },
@@ -134,7 +129,7 @@
       "pageTitle": "Erste Schritte mit WAZA",
       "welcome": {
         "title": "Willkommen bei WAZA",
-        "description": "Dieser Leitfaden hilft Ihnen beim Einstieg in WAZAs Dienste und Werkzeuge. Ob Sie KI-Agenten implementieren, Ihre Geschäftsprozesse optimieren oder Web3-Anwendungen entwickeln möchten, wir führen Sie durch die ersten Schritte."
+        "description": "Dieser Leitfaden hilft Ihnen beim Einstieg in WAZAs Dienste und Werkzeuge. Ob Sie KI-Agenten implementieren, Ihre Geschäftsprozesse optimieren oder Ihren Betrieb automatisieren möchten, wir führen Sie durch die ersten Schritte."
       },
       "quickStart": {
         "title": "Schnellstartanleitung",
@@ -148,8 +143,7 @@
             "description": "Wählen Sie den Dienst, der am besten zu Ihren Bedürfnissen passt:",
             "options": {
               "aiAgents": "KI-Agenten-Entwicklung",
-              "businessSolutions": "Intelligente Geschäftslösungen",
-              "web3": "Web3-Entwicklung"
+              "businessSolutions": "Intelligente Geschäftslösungen"
             }
           },
           "setupEnvironment": {
@@ -166,8 +160,7 @@
         "title": "Wichtige Ressourcen",
         "links": {
           "aiAgents": "KI-Agenten Dokumentation",
-          "businessSolutions": "Leitfaden für Geschäftslösungen",
-          "web3": "Leitfaden für Web3-Entwicklung"
+          "businessSolutions": "Leitfaden für Geschäftslösungen"
         }
       },
       "bestPractices": {
@@ -204,12 +197,6 @@
           "analyze": "Geschäftsdaten analysieren",
           "insights": "Geschäftseinblicke erhalten",
           "automate": "Automatisierungsworkflow erstellen"
-        },
-        "web3": {
-          "title": "Web3 API",
-          "deploy": "Smart Contract bereitstellen",
-          "getContract": "Vertragsdetails abrufen",
-          "interact": "Mit Smart Contract interagieren"
         }
       },
       "rateLimits": {
@@ -235,55 +222,6 @@
         }
       },
       "supportButton": "API-Support erhalten"
-    },
-    "web3": {
-      "pageTitle": "Web3-Entwicklung Dokumentation",
-      "introduction": {
-        "title": "Einführung",
-        "description": "WAZAs Web3-Entwicklungsdienste helfen Ihnen, dezentrale Anwendungen zu erstellen und Blockchain-Technologie in Ihr Unternehmen zu integrieren. Diese Dokumentation deckt alles ab, von grundlegenden Konzepten bis zur fortgeschrittenen Implementierung."
-      },
-      "coreConcepts": {
-        "title": "Kernkonzepte",
-        "items": {
-          "blockchain": "Blockchain-Grundlagen",
-          "smartContracts": "Smart Contracts",
-          "dapps": "Dezentrale Anwendungen (dApps)",
-          "web3Integration": "Web3-Integration"
-        }
-      },
-      "developmentGuide": {
-        "title": "Entwicklungsleitfaden",
-        "description": "Befolgen Sie diese Schritte zur Entwicklung von Web3-Anwendungen:",
-        "steps": {
-          "environment": "Umgebungseinrichtung",
-          "smartContract": "Smart-Contract-Entwicklung",
-          "frontend": "Frontend-Integration",
-          "testing": "Tests und Bereitstellung",
-          "security": "Sicherheitsaspekte"
-        }
-      },
-      "smartContractDev": {
-        "title": "Smart-Contract-Entwicklung",
-        "description": "Erfahren Sie, wie Sie Smart Contracts schreiben und bereitstellen:",
-        "items": {
-          "solidity": "Solidity-Grundlagen",
-          "designPatterns": "Vertragsdesignmuster",
-          "testing": "Testen und Debuggen",
-          "gasOptimization": "Gas-Optimierung",
-          "securityBestPractices": "Sicherheits-Best-Practices"
-        }
-      },
-      "web3Integration": {
-        "title": "Web3-Integration",
-        "description": "Integrieren Sie Web3-Funktionalität in Ihre Anwendungen:",
-        "items": {
-          "wallet": "Wallet-Integration",
-          "transactions": "Transaktionsverwaltung",
-          "events": "Event-Handling",
-          "storage": "Datenspeicherlösungen"
-        }
-      },
-      "supportButton": "Support erhalten"
     },
     "nav": {
       "home": "Startseite",

@@ -51,6 +51,18 @@
         "link": "https://roster-os.com",
         "video": "/video/rosteros-promo-en.mp4",
         "poster": "/video/rosteros-promo-en.jpg"
+      },
+      "3": {
+        "title": "Moon Control",
+        "description": "Marketing-Plattform für Restaurantgruppen, gebaut mit Moon Guides: Kassenumsätze, Meta Ads, Content und Bewertungen pro Marke und Standort, Reports, die entscheiden, und KI-qualifizierte Leads.",
+        "tags": [
+          "SaaS",
+          "Restaurants",
+          "Datengetriebenes Marketing"
+        ],
+        "link": "/contact",
+        "video": "/video/mooncontrol-promo.mp4",
+        "poster": "/video/mooncontrol-promo.jpg"
       }
     }
   }

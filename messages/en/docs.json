@@ -3,7 +3,7 @@
     "main": {
       "hero": {
         "title": "Documentation",
-        "description": "Everything you need to know about WAZA's services, APIs, and integrations."
+        "description": "How to integrate with what we build: agents, platforms and API."
       },
       "sections": {
         "aiAgents": {
@@ -14,11 +14,6 @@
         "businessSolutions": {
           "title": "Business Solutions",
           "description": "Explore our smart business solutions and learn how to implement them effectively.",
-          "button": "View Documentation"
-        },
-        "web3": {
-          "title": "Web3 Development",
-          "description": "Comprehensive guides for blockchain integration and Web3 development.",
           "button": "View Documentation"
         }
       },
@@ -134,7 +129,7 @@
       "pageTitle": "Getting Started with WAZA",
       "welcome": {
         "title": "Welcome to WAZA",
-        "description": "This guide will help you get started with WAZA's services and tools. Whether you're looking to implement AI agents, optimize your business processes, or develop Web3 applications, we'll guide you through the initial steps."
+        "description": "This guide will help you get started with WAZA's services and tools. Whether you're looking to implement AI agents, optimize your business processes, or automate your operations, we'll guide you through the initial steps."
       },
       "quickStart": {
         "title": "Quick Start Guide",
@@ -148,8 +143,7 @@
             "description": "Select the service that best fits your needs:",
             "options": {
               "aiAgents": "AI Agents Development",
-              "businessSolutions": "Smart Business Solutions",
-              "web3": "Web3 Development"
+              "businessSolutions": "Smart Business Solutions"
             }
           },
           "setupEnvironment": {
@@ -166,8 +160,7 @@
         "title": "Essential Resources",
         "links": {
           "aiAgents": "AI Agents Documentation",
-          "businessSolutions": "Business Solutions Guide",
-          "web3": "Web3 Development Guide"
+          "businessSolutions": "Business Solutions Guide"
         }
       },
       "bestPractices": {
@@ -204,12 +197,6 @@
           "analyze": "Analyze business data",
           "insights": "Get business insights",
           "automate": "Create automation workflow"
-        },
-        "web3": {
-          "title": "Web3 API",
-          "deploy": "Deploy smart contract",
-          "getContract": "Get contract details",
-          "interact": "Interact with smart contract"
         }
       },
       "rateLimits": {
@@ -235,55 +222,6 @@
         }
       },
       "supportButton": "Get API Support"
-    },
-    "web3": {
-      "pageTitle": "Web3 Development Documentation",
-      "introduction": {
-        "title": "Introduction",
-        "description": "WAZA's Web3 Development services help you build decentralized applications and integrate blockchain technology into your business. This documentation covers everything from basic concepts to advanced implementation."
-      },
-      "coreConcepts": {
-        "title": "Core Concepts",
-        "items": {
-          "blockchain": "Blockchain Fundamentals",
-          "smartContracts": "Smart Contracts",
-          "dapps": "Decentralized Applications (dApps)",
-          "web3Integration": "Web3 Integration"
-        }
-      },
-      "developmentGuide": {
-        "title": "Development Guide",
-        "description": "Follow these steps to develop Web3 applications:",
-        "steps": {
-          "environment": "Environment Setup",
-          "smartContract": "Smart Contract Development",
-          "frontend": "Frontend Integration",
-          "testing": "Testing and Deployment",
-          "security": "Security Considerations"
-        }
-      },
-      "smartContractDev": {
-        "title": "Smart Contract Development",
-        "description": "Learn how to write and deploy smart contracts:",
-        "items": {
-          "solidity": "Solidity Basics",
-          "designPatterns": "Contract Design Patterns",
-          "testing": "Testing and Debugging",
-          "gasOptimization": "Gas Optimization",
-          "securityBestPractices": "Security Best Practices"
-        }
-      },
-      "web3Integration": {
-        "title": "Web3 Integration",
-        "description": "Integrate Web3 functionality into your applications:",
-        "items": {
-          "wallet": "Wallet Integration",
-          "transactions": "Transaction Management",
-          "events": "Event Handling",
-          "storage": "Data Storage Solutions"
-        }
-      },
-      "supportButton": "Get Support"
     },
     "nav": {
       "home": "Home",

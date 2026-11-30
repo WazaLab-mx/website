@@ -1,24 +1,24 @@
 {
   "about": {
     "hero": {
-      "badge": "Our Story",
+      "badge": "Who we are",
       "title": "About",
       "titleHighlight": "WAZA",
-      "description": "We create practical, functional AI tools to help",
-      "descriptionHighlight": "entrepreneurs and businesses",
-      "descriptionEnd": "be more productive and scale without friction.",
-      "cta": "Explore Our Story"
+      "description": "An AI development lab in Mexico. We build digital products for",
+      "descriptionHighlight": "businesses, media and agencies",
+      "descriptionEnd": ", and operate them together with Moon Guides, our creative partner.",
+      "cta": "Read the story"
     },
     "origin": {
-      "label": "Genesis",
-      "title": "Our Origin Story",
-      "paragraph1": "WAZA was born from a simple observation: most AI solutions",
-      "paragraph1Highlight": "don't land in the day-to-day of businesses",
-      "paragraph1End": ". They live in demos and presentations, but don't solve real problems.",
-      "paragraph2": "We are a team that blends",
-      "paragraph2Highlight": "ingenuity and technical knowledge",
-      "paragraph2End": "to create tools that work. Ready-to-use products, custom development, and training so your team masters AI instead of depending on it.",
-      "imageAlt": "WAZA team collaborating"
+      "label": "Origin",
+      "title": "Where we come from",
+      "paragraph1": "WAZA was born from a simple observation: most AI projects",
+      "paragraph1Highlight": "never reach production",
+      "paragraph1End": ". They stay in demos, decks and proofs of concept nobody uses.",
+      "paragraph2": "We are a small lab that blends",
+      "paragraph2Highlight": "engineering, data and creative judgment",
+      "paragraph2End": "to ship products people use every day: city guides, marketing platforms for restaurants, tools for the music industry and digital media. With Moon Guides, a studio of creatives who solve problems with technology, we cover the whole way from brief to campaign.",
+      "imageAlt": "The WAZA team at work"
     },
     "nameMeaning": {
       "title": "The Meaning Behind Our Name",
@@ -58,9 +58,9 @@
       "belief5": "We are",
       "belief5Highlight": "craftspeople with a sense of humor",
       "belief5End": ". We are engineers who dream beyond constraints. We are artists who build with logic and code.",
-      "belief6": "We are creating",
-      "belief6Highlight": "recursively improving systems",
-      "belief6End": "—technology that enhances itself. We are developing companies that will transcend today's giants. We are writing the future, one line of code at a time.",
+      "belief6": "We are building",
+      "belief6Highlight": "tools that work on their own",
+      "belief6End": "—agents that answer, reports that decide, videos that are programmed. We write the future of the businesses around us, one line of code at a time.",
       "closing": "We are Waza.",
       "closingSubtext": "And we're creating a cooler world."
     },
@@ -68,17 +68,17 @@
       "label": "Purpose",
       "title": "Mission & Vision",
       "missionTitle": "Our Mission",
-      "missionText": "To transform the digital landscape by creating",
-      "missionHighlight1": "AI-native products",
-      "missionMiddle": "that seamlessly blend technological brilliance with human creativity, pushing the boundaries of what's possible while maintaining a spirit of",
-      "missionHighlight2": "playfulness and craftsmanship",
+      "missionText": "Turn business problems into",
+      "missionHighlight1": "digital products that work",
+      "missionMiddle": ", using AI where it helps and real data always, with a spirit of",
+      "missionHighlight2": "craft and play",
       "missionEnd": ".",
       "visionTitle": "Our Vision",
-      "visionText": "To build a world where",
-      "visionHighlight1": "AI and human intelligence amplify each other",
-      "visionMiddle": ", creating products and companies that exceed traditional growth trajectories while making technology more",
-      "visionHighlight2": "intuitive, effective, and aligned",
-      "visionEnd": "with human values."
+      "visionText": "That any business in Mexico can have",
+      "visionHighlight1": "the technology only large companies used to have",
+      "visionMiddle": ": connected data, agents working for you and products that improve",
+      "visionHighlight2": "every week",
+      "visionEnd": "."
     },
     "values": {
       "label": "Principles",
@@ -112,11 +112,11 @@
         "descriptionEnd": "in everything we do. Every day, every project, and every interaction is an opportunity to make small, meaningful changes that compound over time."
       },
       "recursiveImprovement": {
-        "abbr": "RI",
-        "title": "Recursive Improvement",
+        "abbr": "PR",
+        "title": "In production, not in demos",
         "description": "We design systems that",
-        "descriptionHighlight": "grow stronger through use",
-        "descriptionEnd": ", continuously evolving and adapting rather than becoming obsolete."
+        "descriptionHighlight": "get used from week one",
+        "descriptionEnd": ", with real data and auditable metrics, instead of prototypes that stay in the deck."
       },
       "globalPerspective": {
         "abbr": "GP",
@@ -127,32 +127,32 @@
       }
     },
     "approach": {
-      "label": "Methodology",
-      "title": "Our Approach",
-      "imageAlt": "WAZA approach to technology",
+      "label": "How we work",
+      "title": "Our approach",
+      "imageAlt": "How WAZA works",
       "aiNative": {
-        "title": "AI-Native Foundation",
-        "description": "Unlike providers that add AI capabilities to existing approaches, WAZA builds with",
-        "descriptionHighlight": "artificial intelligence as a foundational element",
-        "descriptionEnd": ", enabling systems that continuously learn and adapt based on interactions."
+        "title": "AI where it helps",
+        "description": "We don't add AI for show. We use it where it changes the outcome:",
+        "descriptionHighlight": "explaining data, answering messages, generating content",
+        "descriptionEnd": ". The numbers are computed by rules you can audit."
       },
       "technicalCreative": {
-        "title": "Technical-Creative Fusion",
-        "description": "In contrast to the industry's typical separation of technical and creative concerns, WAZA",
-        "descriptionHighlight": "integrates these dimensions from the outset",
-        "descriptionEnd": ", creating solutions that are both technically excellent and emotionally engaging."
+        "title": "Technique and creativity together",
+        "description": "We work with Moon Guides, a studio of creatives who solve problems with technology:",
+        "descriptionHighlight": "strategy, paid media, design and production",
+        "descriptionEnd": "next to the engineering from day one."
       },
       "selfRecursive": {
-        "title": "Self-Recursive Improvement",
-        "description": "While conventional solutions require ongoing maintenance and eventual replacement, WAZA creates",
-        "descriptionHighlight": "systems designed to improve themselves",
-        "descriptionEnd": ", delivering increasing value over time rather than depreciation."
+        "title": "Fast and in production",
+        "description": "We ship in weeks, not quarters:",
+        "descriptionHighlight": "a platform in production in two weeks",
+        "descriptionEnd": ", then weekly improvements driven by the data and the people using it."
       },
       "ecosystem": {
-        "title": "Ecosystem Thinking",
-        "description": "Instead of building isolated products or features, WAZA develops",
-        "descriptionHighlight": "cohesive digital ecosystems",
-        "descriptionEnd": "—solutions designed as platforms rather than fixed products, with components that interact to create emergent capabilities."
+        "title": "Connected data",
+        "description": "Sales, social, reviews, messages and operations",
+        "descriptionHighlight": "in one place",
+        "descriptionEnd": ", so every decision has a source and every report ends in an action."
       }
     },
     "operatingModel": {
