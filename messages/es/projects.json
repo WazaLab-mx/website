@@ -18,31 +18,39 @@
     "hero": {
       "0": {
         "title": "San Luis Way",
-        "description": "Una plataforma digital integral que conecta a expatriados y locales en San Luis Potosí. Ofrece recomendaciones curadas, guías culturales y una red confiable de proveedores de servicios para ayudar a las personas a navegar e integrarse en la vibrante comunidad de la ciudad.",
-        "tags": ["Guía Local", "Comunidad", "Servicios para Expatriados"],
-        "image": "/images/project-screenshots/san-luis-way.png",
-        "link": "https://sanluisway.com"
+        "description": "La guía curada de San Luis Potosí para viajeros, nómadas digitales y expatriados: directorio de negocios, agenda cultural, clima, tipo de cambio y rutas, en inglés y español.",
+        "tags": [
+          "Directorio Local",
+          "Turismo",
+          "Comunidad"
+        ],
+        "link": "https://sanluisway.com",
+        "video": "/video/sanluisway-promo.mp4",
+        "poster": "/video/sanluisway-promo.jpg"
       },
       "1": {
-        "title": "GlamLocal",
-        "description": "Encuentra servicios de belleza cerca de ti y compra productos premium. Descubre spas, salones y servicios de belleza mejor calificados, compara reseñas, ubicaciones y descubre ofertas exclusivas de productos, todo en un solo lugar. Más de 50,000 reseñas verificadas.",
-        "tags": ["Tech de Belleza", "Servicios Locales", "Emparejamiento IA"],
-        "image": "/images/project-screenshots/glamlocal.png",
-        "link": "https://glamlocal.app/"
+        "title": "Ruido Regional",
+        "description": "Medio independiente de música regional mexicana contemporánea: notas con fuentes verificadas, rutas de conciertos y agenda nacional, construido con Vite y Three.js.",
+        "tags": [
+          "Medio Digital",
+          "Música",
+          "Editorial"
+        ],
+        "link": "https://ruidoregional.com",
+        "video": "/video/ruido-regional-promo.mp4",
+        "poster": "/video/ruido-regional-promo.jpg"
       },
       "2": {
-        "title": "BriefBoy",
-        "description": "Genera briefs publicitarios profesionales en segundos. Sin rodeos, sin complicaciones. BriefBoy convierte ideas en bruto en briefs creativos claros y accionables que los equipos pueden ejecutar — hecho para agencias y equipos de marketing in-house.",
-        "tags": ["AdTech", "Copiloto IA", "Briefs Creativos"],
-        "image": "/images/project-screenshots/briefboy.png",
-        "link": "https://brief-boy.com/landing"
-      },
-      "3": {
-        "title": "WikiPueblosMágicos",
-        "description": "Atlas vivo de los 177 Pueblos Mágicos de México con datos turísticos reales y curados. Descubre la historia, cultura e información práctica de cada pueblo — hecho para viajeros, locales y la industria turística.",
-        "tags": ["Turismo", "Cultura", "México"],
-        "image": "/images/project-screenshots/wikipueblosmagicos.png",
-        "link": "https://wikipueblosmagicos.com"
+        "title": "Roster OS",
+        "description": "Sistema operativo para managers y agencias musicales: roster de artistas, fechas, contratos y cobros en un solo panel. La música al frente, tu negocio en orden.",
+        "tags": [
+          "SaaS",
+          "Industria Musical",
+          "Gestión"
+        ],
+        "link": "https://roster-os.com",
+        "video": "/video/rosteros-promo-es.mp4",
+        "poster": "/video/rosteros-promo-es.jpg"
       }
     }
   }

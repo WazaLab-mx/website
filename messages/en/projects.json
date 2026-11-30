@@ -18,31 +18,39 @@
     "hero": {
       "0": {
         "title": "San Luis Way",
-        "description": "A comprehensive digital platform connecting expatriates and locals in San Luis Potosi. The platform offers curated recommendations, cultural guides, and a trusted network of service providers to help people navigate and integrate into the city's vibrant community.",
-        "tags": ["Local Guide", "Community", "Expat Services"],
-        "image": "/images/project-screenshots/san-luis-way.png",
-        "link": "https://sanluisway.com"
+        "description": "The curated guide to San Luis Potosí for travelers, digital nomads and expats: business directory, cultural calendar, weather, exchange rate and routes, in English and Spanish.",
+        "tags": [
+          "Local Directory",
+          "Travel",
+          "Community"
+        ],
+        "link": "https://sanluisway.com",
+        "video": "/video/sanluisway-promo.mp4",
+        "poster": "/video/sanluisway-promo.jpg"
       },
       "1": {
-        "title": "GlamLocal",
-        "description": "Find beauty services near you and shop premium products. Discover top-rated spas, salons & beauty services, compare reviews, locations, and discover exclusive product deals -- all in one place. 50,000+ verified reviews.",
-        "tags": ["Beauty Tech", "Local Services", "AI Matching"],
-        "image": "/images/project-screenshots/glamlocal.png",
-        "link": "https://glamlocal.app/"
+        "title": "Ruido Regional",
+        "description": "Independent media outlet covering contemporary Mexican regional music: sourced stories, concert routes and a nationwide calendar, built with Vite and Three.js.",
+        "tags": [
+          "Digital Media",
+          "Music",
+          "Editorial"
+        ],
+        "link": "https://ruidoregional.com",
+        "video": "/video/ruido-regional-promo.mp4",
+        "poster": "/video/ruido-regional-promo.jpg"
       },
       "2": {
-        "title": "BriefBoy",
-        "description": "Generate professional advertising briefs in seconds. No detours, no hassle. BriefBoy turns rough ideas into clear, actionable creative briefs that teams can ship — purpose-built for agencies and in-house marketing teams.",
-        "tags": ["AdTech", "AI Copilot", "Creative Briefs"],
-        "image": "/images/project-screenshots/briefboy.png",
-        "link": "https://brief-boy.com/landing"
-      },
-      "3": {
-        "title": "WikiPueblosMágicos",
-        "description": "A living atlas of Mexico's 177 Pueblos Mágicos with real, curated travel data. Discover each town's history, culture, and practical travel info — built for travelers, locals, and the tourism industry.",
-        "tags": ["Travel", "Culture", "Mexico"],
-        "image": "/images/project-screenshots/wikipueblosmagicos.png",
-        "link": "https://wikipueblosmagicos.com"
+        "title": "Roster OS",
+        "description": "The operating system for music managers and agencies: artist roster, dates, contracts and payments in one dashboard. Music up front, your business in order.",
+        "tags": [
+          "SaaS",
+          "Music Industry",
+          "Operations"
+        ],
+        "link": "https://roster-os.com",
+        "video": "/video/rosteros-promo-en.mp4",
+        "poster": "/video/rosteros-promo-es.jpg"
       }
     }
   }

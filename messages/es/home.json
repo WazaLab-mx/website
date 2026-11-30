@@ -48,16 +48,13 @@
       "viewAll": "Todos los proyectos",
       "items": {
         "0": {
-          "description": "Un hogar digital para expatriados y locales en San Luis Potosí."
+          "description": "La guía curada de San Luis Potosí: directorio, agenda y comunidad."
         },
         "1": {
-          "description": "Servicios y productos de belleza, curados y locales."
+          "description": "Medio independiente de música regional mexicana contemporánea."
         },
         "2": {
-          "description": "Briefs publicitarios profesionales generados en segundos. Sin rodeos, sin complicaciones."
-        },
-        "3": {
-          "description": "Atlas vivo de los 177 Pueblos Mágicos de México — datos turísticos reales, curados."
+          "description": "Roster, fechas, contratos y cobros para managers musicales."
         }
       }
     },

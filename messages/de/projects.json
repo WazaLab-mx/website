@@ -18,31 +18,39 @@
     "hero": {
       "0": {
         "title": "San Luis Way",
-        "description": "Eine umfassende digitale Plattform, die Expatriates und Einheimische in San Luis Potosí verbindet. Die Plattform bietet kuratierte Empfehlungen, Kulturführer und ein vertrauenswürdiges Netzwerk von Dienstleistern, um Menschen bei der Navigation und Integration in die lebendige Gemeinschaft der Stadt zu helfen.",
-        "tags": ["Lokaler Führer", "Gemeinschaft", "Expat-Services"],
-        "image": "/images/project-screenshots/san-luis-way.png",
-        "link": "https://sanluisway.com"
+        "description": "Der kuratierte Guide für San Luis Potosí für Reisende, digitale Nomaden und Expats: Branchenverzeichnis, Kulturkalender, Wetter, Wechselkurs und Routen, auf Englisch und Spanisch.",
+        "tags": [
+          "Lokales Verzeichnis",
+          "Reisen",
+          "Community"
+        ],
+        "link": "https://sanluisway.com",
+        "video": "/video/sanluisway-promo.mp4",
+        "poster": "/video/sanluisway-promo.jpg"
       },
       "1": {
-        "title": "GlamLocal",
-        "description": "Finden Sie Beauty-Services in Ihrer Nähe und kaufen Sie Premium-Produkte. Entdecken Sie erstklassige Spas, Salons und Beauty-Services, vergleichen Sie Bewertungen, Standorte und entdecken Sie exklusive Produktangebote — alles an einem Ort. Über 50.000 verifizierte Bewertungen.",
-        "tags": ["Beauty Tech", "Lokale Services", "KI-Matching"],
-        "image": "/images/project-screenshots/glamlocal.png",
-        "link": "https://glamlocal.app/"
+        "title": "Ruido Regional",
+        "description": "Unabhängiges Medium für zeitgenössische mexikanische Regionalmusik: belegte Artikel, Konzertrouten und ein landesweiter Kalender, gebaut mit Vite und Three.js.",
+        "tags": [
+          "Digitales Medium",
+          "Musik",
+          "Redaktion"
+        ],
+        "link": "https://ruidoregional.com",
+        "video": "/video/ruido-regional-promo.mp4",
+        "poster": "/video/ruido-regional-promo.jpg"
       },
       "2": {
-        "title": "BriefBoy",
-        "description": "Erstellen Sie professionelle Werbe-Briefs in Sekunden. Ohne Umwege, ohne Aufwand. BriefBoy verwandelt rohe Ideen in klare, umsetzbare Creative-Briefs, die Teams direkt ausliefern können — entwickelt für Agenturen und interne Marketing-Teams.",
-        "tags": ["AdTech", "KI-Copilot", "Creative Briefs"],
-        "image": "/images/project-screenshots/briefboy.png",
-        "link": "https://brief-boy.com/landing"
-      },
-      "3": {
-        "title": "WikiPueblosMágicos",
-        "description": "Ein lebender Atlas der 177 Pueblos Mágicos Mexikos mit echten, kuratierten Reisedaten. Entdecke die Geschichte, Kultur und praktische Reiseinformationen jedes Ortes — für Reisende, Einheimische und die Tourismusbranche.",
-        "tags": ["Reisen", "Kultur", "Mexiko"],
-        "image": "/images/project-screenshots/wikipueblosmagicos.png",
-        "link": "https://wikipueblosmagicos.com"
+        "title": "Roster OS",
+        "description": "Das Betriebssystem für Musikmanager und Agenturen: Künstler-Roster, Termine, Verträge und Zahlungen in einem Dashboard. Die Musik im Vordergrund, dein Geschäft in Ordnung.",
+        "tags": [
+          "SaaS",
+          "Musikbranche",
+          "Verwaltung"
+        ],
+        "link": "https://roster-os.com",
+        "video": "/video/rosteros-promo-en.mp4",
+        "poster": "/video/rosteros-promo-es.jpg"
       }
     }
   }

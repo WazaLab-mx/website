@@ -4,27 +4,16 @@ import { useCallback, useEffect, useState } from "react";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { ProjectHeroSlide } from "./ProjectHeroSlide";
-
-interface Project {
-  id: number;
-  title: string;
-  description: string;
-  image: string;
-  tags: string[];
-  link: string;
-}
+import type { VideoProject } from "./types";
 
 interface ProjectHeroStoryProps {
-  projects: Project[];
+  projects: VideoProject[];
 }
-
-const AUTO_ADVANCE_INTERVAL = 6000;
 
 export function ProjectHeroStory({ projects }: ProjectHeroStoryProps) {
   const t = useTranslations("projects.ui");
   const [activeIndex, setActiveIndex] = useState(0);
   const [direction, setDirection] = useState<"next" | "prev" | null>(null);
-  const [isPaused, setIsPaused] = useState(false);
   const [progress, setProgress] = useState(0);
 
   const goToNext = useCallback(() => {
@@ -45,23 +34,6 @@ export function ProjectHeroStory({ projects }: ProjectHeroStoryProps) {
     setProgress(0);
   }, [activeIndex]);
 
-  // Auto-advance
-  useEffect(() => {
-    if (isPaused) return;
-
-    const progressInterval = setInterval(() => {
-      setProgress((prev) => {
-        if (prev >= 100) {
-          goToNext();
-          return 0;
-        }
-        return prev + (100 / (AUTO_ADVANCE_INTERVAL / 50));
-      });
-    }, 50);
-
-    return () => clearInterval(progressInterval);
-  }, [isPaused, goToNext]);
-
   // Keyboard navigation
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
@@ -74,11 +46,7 @@ export function ProjectHeroStory({ projects }: ProjectHeroStoryProps) {
   }, [goToNext, goToPrev]);
 
   return (
-    <section
-      className="relative h-screen w-full overflow-hidden bg-black"
-      onMouseEnter={() => setIsPaused(true)}
-      onMouseLeave={() => setIsPaused(false)}
-    >
+    <section className="relative h-screen w-full overflow-hidden bg-black">
       {/* Slides */}
       {projects.map((project, index) => (
         <ProjectHeroSlide
@@ -86,6 +54,8 @@ export function ProjectHeroStory({ projects }: ProjectHeroStoryProps) {
           project={project}
           isActive={activeIndex === index}
           direction={direction}
+          onProgress={setProgress}
+          onEnded={goToNext}
         />
       ))}
 

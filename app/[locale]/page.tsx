@@ -5,9 +5,9 @@ import { useTranslations } from "next-intl";
 import { Button } from "@/components/ui/button";
 import { ChevronDown, ArrowUpRight } from "lucide-react";
 import dynamic from "next/dynamic";
-import Image from "next/image";
 import { Header } from "@/app/[locale]/components/ui/header";
 import { Footer } from "@/app/[locale]/components/ui/footer";
+import { HoverVideo } from "@/app/[locale]/components/ui/hover-video";
 
 const FaultyTerminal = dynamic(() => import("@/components/ui/FaultyTerminal"), { ssr: false });
 
@@ -18,31 +18,27 @@ const servicesKeys = ["0", "1", "2"] as const;
 const projects = [
   {
     title: "San Luis Way",
-    image: "/images/project-screenshots/san-luis-way.png",
+    video: "/video/sanluisway-promo.mp4",
+    poster: "/video/sanluisway-promo.jpg",
     link: "https://sanluisway.com",
     tagKey: "0",
-    stack: ["Next.js", "Supabase", "OpenAI", "Tailwind"],
+    stack: ["Next.js", "Supabase", "Gemini", "Tailwind"],
   },
   {
-    title: "GlamLocal",
-    image: "/images/project-screenshots/glamlocal.png",
-    link: "https://glamlocal.app/",
+    title: "Ruido Regional",
+    video: "/video/ruido-regional-promo.mp4",
+    poster: "/video/ruido-regional-promo.jpg",
+    link: "https://ruidoregional.com",
     tagKey: "1",
-    stack: ["Next.js", "Supabase", "OpenAI", "Tailwind"],
+    stack: ["Vite", "Three.js", "JavaScript", "CSS"],
   },
   {
-    title: "BriefBoy",
-    image: "/images/project-screenshots/briefboy.png",
-    link: "https://brief-boy.com/landing",
+    title: "Roster OS",
+    video: "/video/rosteros-promo-es.mp4",
+    poster: "/video/rosteros-promo-es.jpg",
+    link: "https://roster-os.com",
     tagKey: "2",
-    stack: ["React", "Node.js", "OpenAI", "Tailwind"],
-  },
-  {
-    title: "WikiPueblosMágicos",
-    image: "/images/project-screenshots/wikipueblosmagicos.png",
-    link: "https://wikipueblosmagicos.com",
-    tagKey: "3",
-    stack: ["Next.js", "Supabase", "OpenAI", "Tailwind"],
+    stack: ["React", "Node.js", "Railway", "Tailwind"],
   },
 ] as const;
 
@@ -216,12 +212,11 @@ export default function Home() {
                   className={`smooth-reveal stagger-${i + 1} group block`}
                 >
                   <div className="relative aspect-[16/10] overflow-hidden rounded-lg bg-gray-200 dark:bg-gray-800">
-                    <Image
-                      src={p.image}
-                      alt={p.title}
-                      fill
-                      className="object-cover object-top transition-transform duration-700 ease-out group-hover:scale-105"
-                      sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                    <HoverVideo
+                      src={p.video}
+                      poster={p.poster}
+                      title={p.title}
+                      className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-black/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
                   </div>

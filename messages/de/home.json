@@ -48,16 +48,13 @@
       "viewAll": "Alle Projekte",
       "items": {
         "0": {
-          "description": "Ein digitales Zuhause für Expats und Einheimische in San Luis Potosí."
+          "description": "Der kuratierte Guide für San Luis Potosí: Verzeichnis, Kalender und Community."
         },
         "1": {
-          "description": "Beauty-Services und Produkte, kuratiert und lokal."
+          "description": "Unabhängiges Medium für zeitgenössische mexikanische Regionalmusik."
         },
         "2": {
-          "description": "Professionelle Werbe-Briefs in Sekunden. Ohne Umwege, ohne Aufwand."
-        },
-        "3": {
-          "description": "Lebender Atlas der 177 Pueblos Mágicos Mexikos — echte Reisedaten, kuratiert."
+          "description": "Roster, Termine, Verträge und Zahlungen für Musikmanager."
         }
       }
     },
