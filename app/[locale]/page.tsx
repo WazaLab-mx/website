@@ -219,7 +219,7 @@ export default function Home() {
                   rel="noopener noreferrer"
                   className={`smooth-reveal stagger-${i + 1} group block`}
                 >
-                  <div className="relative aspect-[16/10] overflow-hidden rounded-lg bg-gray-200 dark:bg-gray-800">
+                  <div className="relative aspect-video overflow-hidden rounded-lg bg-gray-200 dark:bg-gray-800">
                     <HoverVideo
                       src={p.video}
                       poster={p.poster}
