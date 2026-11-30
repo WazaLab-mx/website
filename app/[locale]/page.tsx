@@ -3,11 +3,13 @@
 import { Link } from "@/i18n/navigation";
 import { useTranslations } from "next-intl";
 import { Button } from "@/components/ui/button";
-import { ChevronDown, ArrowUpRight } from "lucide-react";
+import { ChevronDown, ArrowUpRight, Play } from "lucide-react";
 import dynamic from "next/dynamic";
 import { Header } from "@/app/[locale]/components/ui/header";
 import { Footer } from "@/app/[locale]/components/ui/footer";
 import { HoverVideo } from "@/app/[locale]/components/ui/hover-video";
+import { VideoLightbox } from "@/app/[locale]/components/ui/video-lightbox";
+import { useState } from "react";
 
 const FaultyTerminal = dynamic(() => import("@/components/ui/FaultyTerminal"), { ssr: false });
 
@@ -49,6 +51,7 @@ const projects = [
 export default function Home() {
   const t = useTranslations("home");
   const tA11y = useTranslations("common.accessibility");
+  const [openProject, setOpenProject] = useState<number | null>(null);
 
   const scrollToPillars = () => {
     document.getElementById("pillars")?.scrollIntoView({ behavior: "smooth" });
@@ -208,10 +211,12 @@ export default function Home() {
 
             <div className="grid md:grid-cols-2 gap-8 md:gap-12">
               {projects.map((p, i) => (
-                <Link
+                <button
+                  type="button"
                   key={p.title}
-                  href={`/projects#p${i}`}
-                  className={`smooth-reveal stagger-${i + 1} group block`}
+                  onClick={() => setOpenProject(i)}
+                  aria-label={tA11y("playVideo", { title: p.title })}
+                  className={`smooth-reveal stagger-${i + 1} group block text-left w-full`}
                 >
                   <div className="relative aspect-video overflow-hidden rounded-lg bg-gray-200 dark:bg-gray-800">
                     <HoverVideo
@@ -221,6 +226,11 @@ export default function Home() {
                       className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-black/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+                    <div className="absolute inset-0 flex items-center justify-center">
+                      <span className="flex h-16 w-16 items-center justify-center rounded-full bg-white/90 text-black shadow-lg transition-transform duration-300 group-hover:scale-110">
+                        <Play className="h-7 w-7 ml-1" />
+                      </span>
+                    </div>
                   </div>
                   <div className="mt-6 flex items-start justify-between gap-4">
                     <div>
@@ -241,13 +251,22 @@ export default function Home() {
                         ))}
                       </div>
                     </div>
-                    <ArrowUpRight className="h-6 w-6 flex-shrink-0 mt-1 text-gray-400 group-hover:text-black dark:group-hover:text-white transition-all duration-300 group-hover:translate-x-1 group-hover:-translate-y-1" />
+                    <Play className="h-6 w-6 flex-shrink-0 mt-1 text-gray-400 group-hover:text-black dark:group-hover:text-white transition-colors duration-300" />
                   </div>
-                </Link>
+                </button>
               ))}
             </div>
           </div>
         </section>
+
+        {openProject !== null && (
+          <VideoLightbox
+            src={projects[openProject].video}
+            poster={projects[openProject].poster}
+            title={projects[openProject].title}
+            onClose={() => setOpenProject(null)}
+          />
+        )}
 
         {/* SERVICES / HOW WE WORK */}
         <section className="w-full py-32 md:py-48 bg-white dark:bg-gray-950">

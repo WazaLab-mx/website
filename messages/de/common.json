@@ -31,7 +31,9 @@
     "accessibility": {
       "wazaHome": "WAZA Startseite",
       "mainContent": "Hauptinhalt",
-      "goToProject": "Zum Projekt {number}"
+      "goToProject": "Zum Projekt {number}",
+      "closeVideo": "Video schließen",
+      "playVideo": "Video von {title} abspielen"
     },
     "metadata": {
       "title": "WAZA - Angewandte KI, echte Produkte, in Produktion",

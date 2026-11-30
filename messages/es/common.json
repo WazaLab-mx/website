@@ -31,7 +31,9 @@
     "accessibility": {
       "wazaHome": "WAZA Inicio",
       "mainContent": "Contenido principal",
-      "goToProject": "Ir al proyecto {number}"
+      "goToProject": "Ir al proyecto {number}",
+      "closeVideo": "Cerrar video",
+      "playVideo": "Ver el video de {title}"
     },
     "metadata": {
       "title": "WAZA - IA aplicada, productos reales, en producción",
